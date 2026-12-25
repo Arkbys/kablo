@@ -16,14 +16,27 @@ jobs:
           D=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
           set +e
           xcodebuild -project KabloKesit.xcodeproj -target KabloKesit -configuration Release -sdk iphoneos CODE_SIGNING_ALLOWED=NO build > sonuc/derleme.log 2>&1; echo "derleme $?" | tee sonuc/durum.txt
-          xcodebuild -project KabloKesit.xcodeproj -list > sonuc/liste.txt 2>&1
-          python3 .github/sema.py
-          xcodebuild test -project KabloKesit.xcodeproj -scheme Bulut -destination "id=$D" CODE_SIGNING_ALLOWED=NO > sonuc/test.log 2>&1; echo "test $?" | tee -a sonuc/durum.txt
-          cp /tmp/resim/*.png sonuc/ 2>/dev/null
           grep -E "error:|warning:" sonuc/derleme.log | sort -u > sonuc/uyari.txt
-          grep -E "error:|Test Case|Executed|TEST" sonuc/test.log > sonuc/test-ozet.txt
+          echo "D=$D" >> $GITHUB_ENV
           exit 0
-      - name: Sonucu geri yaz
+      - name: Derleme sonucu
+        if: always()
         run: |
           git config user.name test; git config user.email test@users.noreply.github.com
-          git checkout --orphan iphone-sonuc; git rm -rfq --cached .; git add -f sonuc; git commit -qm sonuc; git push -f origin iphone-sonuc
+          rm -rf /tmp/g && mkdir /tmp/g && cp -r sonuc /tmp/g/ && cd /tmp/g && git init -q && git add -Af . && git -c user.name=t -c user.email=t@t commit -qm sonuc
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/iphone-derleme
+      - name: Simulatorde dene
+        timeout-minutes: 25
+        run: |
+          set +e; python3 .github/sema.py
+          (xcrun simctl boot $D; xcrun simctl bootstatus $D -b) > sonuc/acilis.txt 2>&1; date >> sonuc/acilis.txt
+          perl -e 'alarm 900; exec @ARGV' xcodebuild test -project KabloKesit.xcodeproj -scheme Bulut -destination "id=$D" -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=NO > sonuc/test.log 2>&1; echo "test $?" | tee -a sonuc/durum.txt
+          cp /tmp/resim/*.png sonuc/ 2>/dev/null
+          grep -E "error:|Test Case|Executed|TEST" sonuc/test.log > sonuc/test-ozet.txt
+          exit 0
+      - name: Test sonucu
+        if: always()
+        run: |
+          git config user.name test; git config user.email test@users.noreply.github.com
+          rm -rf /tmp/g && mkdir /tmp/g && cp -r sonuc /tmp/g/ && cd /tmp/g && git init -q && git add -Af . && git -c user.name=t -c user.email=t@t commit -qm sonuc
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/iphone-sonuc
