@@ -171,6 +171,8 @@ struct EkranDugmeleri: ViewModifier {
 
     func body(content: Content) -> some View {
         content
+            .toolbarBackground(Color(.systemGroupedBackground), for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) { Button("Hakkında", systemImage: "info.circle") { hakkinda = true } }
                 ToolbarItemGroup(placement: .topBarTrailing) {

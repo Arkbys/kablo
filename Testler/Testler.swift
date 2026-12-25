@@ -43,10 +43,9 @@ final class Testler: XCTestCase {
     }
 
     func testKoyu() {
-        XCUIDevice.shared.appearance = .dark; sleep(2); resim("14-koyu")
+        sleep(2); resim("14-koyu")
         app.swipeUp(); app.swipeUp(); app.swipeUp(); resim("15-koyu-sonuc")
         app.tabBars.buttons["Kablo kontrol"].tap(); sleep(1); app.swipeUp(); app.swipeUp(); resim("16-koyu-kontrol")
-        XCUIDevice.shared.appearance = .light
     }
     /// Uygulama kapanıp açılınca değerler ve kayıtlar durmalı
     func testZHatirla() {
