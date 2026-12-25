@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Kablo kesit hesabı</title>
+<meta name="claude:search" content="İnternetsiz çalışan kablo kesit hesaplama uygulaması. Kablo tipi, yük, uzunluk ve döşeme şekli girilir; uygun kesit, sigorta ve gerilim düşümü gösterilir. Kablonun kesit resmi sonuca göre değişir.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kablo Kesit"><meta name="theme-color" content="#0a4f94">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1620);--ink:light-dark(#14202b,#eaf1f7);--dim:light-dark(#4c5b69,#a9b9c7);--line:light-dark(#b9c6d1,#3a4c5c);--soft:light-dark(#eef4f9,#152535);--band:#0a4f94;--cu:light-dark(#a9531a,#f0a36b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:1080px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr)}
+.pad{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+#head{position:sticky;top:0;z-index:2;background:var(--band);color:#fff;padding-top:calc(12px + env(safe-area-inset-top));padding-bottom:14px;box-shadow:100vw 0 var(--band),-100vw 0 var(--band)}
+#head.no{--band:#a3271c}
+h1{font-size:15px;font-weight:500;margin:0;opacity:.9}
+#size{font-size:clamp(26px,7.4vw,40px);font-weight:700;line-height:1.1;margin:4px 0 2px}
+#sub{font-size:16px;min-height:1.4em}
+form{padding-block:20px;display:grid;gap:18px}
+label,legend{font-weight:600;display:block;margin-bottom:6px;padding:0}
+fieldset{border:0;margin:0;padding:0}
+select,input[type=text]{width:100%;height:48px;font:inherit;font-size:17px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:0 12px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:end}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.seg label{flex:1 1 auto;margin:0;font-weight:500;cursor:pointer}
+.seg input{position:absolute;opacity:0}
+.seg span{display:flex;min-height:46px;align-items:center;justify-content:center;text-align:center;padding:4px 12px;border:1.5px solid var(--line);border-radius:8px}
+.seg input:checked+span{background:var(--band);border-color:var(--band);color:#fff;font-weight:600}
+:focus-visible,.seg input:focus-visible+span{outline:3px solid var(--cu);outline-offset:2px}
+.hint{margin:8px 0 0;color:var(--dim);font-size:15px}
+[hidden]{display:none!important}
+summary{min-height:46px;display:flex;align-items:center;font-weight:600;cursor:pointer;color:var(--cu)}summary::before{content:"+";width:1.2em;font-size:20px}details[open]>summary::before{content:"–"}
+details>div{display:grid;gap:14px}
+#out{background:var(--soft);padding-block:20px calc(28px + env(safe-area-inset-bottom))}
+#pic{display:block;width:min(230px,62vw);margin:0 auto 14px}
+dl{margin:0}dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}dt{color:var(--dim)}dd{margin:0;font-weight:600;text-align:right}
+#why{margin:14px 0 0;font-weight:600;color:var(--cu)}
+#notes{margin:12px 0 0;padding-left:20px}#notes li{margin:6px 0}
+#steps p{margin:0}.small{font-size:14px;color:var(--dim)}
+@media(min-width:820px){main{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start}#head{grid-column:1/-1;padding-block:20px}#out{min-height:calc(100vh - 130px)}form{padding-block:26px}}
+</style></head><body><main>
+<header id="head" class="pad" aria-live="polite"><h1>Kablo kesit hesabı</h1><div id="size"></div><div id="sub"></div></header>
+<form id="f" class="pad" autocomplete="off">
+ <div><label for="tip">Kablo tipi</label><select id="tip"></select><p class="hint" id="tipH"></p></div>
+ <fieldset id="fazB"><legend>Faz</legend><div class="seg"><label><input type="radio" name="faz" id="faz3" value="3" checked><span>Üç faz 400 V</span></label><label><input type="radio" name="faz" id="faz1" value="1"><span>Tek faz 230 V</span></label></div></fieldset>
+ <div class="two"><div><label for="yuk">Yük</label><input type="text" inputmode="decimal" id="yuk" value="45"></div>
+  <div class="seg" role="radiogroup" aria-label="Yük birimi"><label><input type="radio" name="br" id="brk" value="kW" checked><span>kW</span></label><label><input type="radio" name="br" id="bra" value="A"><span>Amper</span></label></div></div>
+ <fieldset><legend>Yük türü (cos φ)</legend><div class="seg" id="cosS"></div><p class="hint" id="cosH"></p><input type="text" inputmode="decimal" id="cosE" value="0,85" aria-label="cos φ değeri" hidden></fieldset>
+ <fieldset id="kulB"><legend>Hat nereyi besliyor?</legend><div class="seg" id="kulS"></div><p class="hint" id="kulH"></p></fieldset>
+ <div class="two"><div><label for="uz">Uzunluk (m)</label><input type="text" inputmode="decimal" id="uz" value="50"></div><div><label for="dev">Yan yana hat sayısı</label><select id="dev"></select></div></div>
+ <div class="two"><div><label for="dos">Döşeme şekli</label><select id="dos"></select></div><div><label for="sic" id="sicL">Ortam sıcaklığı</label><select id="sic"></select></div></div>
+ <fieldset id="topB" hidden><legend>Toprak cinsi</legend><div class="seg"><label><input type="radio" name="top" id="topk" value="k" checked><span>Kuru toprak</span></label><label><input type="radio" name="top" id="topn" value="n"><span>Normal, nemli toprak</span></label></div><p class="hint">Emin değilseniz kuru toprağı seçin. Kablo biraz kalın çıkar ama güvenli kalır.</p></fieldset>
+ <details id="ek"><summary>Kısa devre ve koruma</summary><div>
+  <div class="two"><div><label for="ik">Kısa devre akımı (kA)</label><input type="text" inputmode="decimal" id="ik" placeholder="bilmiyorsanız boş"></div><div><label for="ts">Açma süresi (s)</label><select id="ts"><option>0,1</option><option>0,2</option><option>0,5</option><option>1</option></select></div></div>
+  <fieldset id="korB"><legend>Koruma cihazı</legend><div class="seg"><label><input type="radio" name="kor" id="kors" value="s" checked><span>Otomat veya şalter</span></label><label><input type="radio" name="kor" id="korn" value="n"><span>NH bıçaklı sigorta</span></label></div></fieldset></div></details>
+</form>
+<section id="out" class="pad"><svg id="pic" viewBox="0 0 200 200" role="img" aria-label="Kablo kesiti"></svg><dl id="dl"></dl><p id="why"></p><ul id="notes"></ul>
+ <details id="stepB"><summary>Nasıl hesaplandı?</summary><div id="steps"></div></details>
+ <p class="small">Ön hesap içindir. Projede kablo üreticisinin kataloğu ve yürürlükteki yönetmelik esas alınır.</p></section>
+</main>
+<script>
+{
+const S=[1.5,2.5,4,6,10,16,25,35,50,70,95,120,150,185,240];
+// Akım taşıma (A): IEC 60364-5-52, 30 °C hava / 20 °C toprak, toprak 2,5 K·m/W. Anahtar: iletken-yalıtım-yüklü damar
+const AL=a=>[0,0,0,0,0,...a];
+const T={
+ B1:{cp3:[15.5,21,28,36,50,68,89,110,134,171,207,239,262,296,346],cp2:[17.5,24,32,41,57,76,101,125,151,192,232,269,300,341,400]},
+ B2:{cp3:[15,20,27,34,46,62,80,99,118,149,179,206,225,255,297],cp2:[16.5,23,30,38,52,69,90,111,133,168,201,232,258,294,344],
+  cx3:[19.5,26,35,44,60,80,105,128,154,194,233,268,300,340,398],cx2:[22,30,40,51,69,91,119,146,175,221,265,305,334,384,459],
+  ap3:AL([48,62,77,92,116,139,160,176,199,232]),ax3:AL([64,84,103,124,156,188,216,240,272,318])},
+ C:{cp3:[17.5,24,32,41,57,76,96,119,144,184,223,259,299,341,403],cp2:[19.5,27,36,46,63,85,112,138,168,213,258,299,344,392,461],
+  cx3:[22,30,40,52,71,96,119,147,179,229,278,322,371,424,500],cx2:[24,33,45,58,80,107,138,171,207,268,328,382,441,506,599],
+  ap3:AL([59,73,90,110,140,170,197,227,259,305]),ax3:AL([76,90,112,136,174,211,245,283,323,382])},
+ E:{cp3:[18.5,25,34,43,60,80,101,126,153,196,238,276,318,362,430],cp2:[22,30,40,51,70,94,119,148,180,232,282,328,379,434,514],
+  cx3:[23,32,42,54,75,100,127,158,192,246,298,346,399,456,538],cx2:[26,36,49,63,86,115,149,185,225,289,352,410,473,542,641],
+  ap3:AL([61,78,96,117,150,183,212,245,280,330]),ax3:AL([77,97,120,146,187,227,263,304,347,409])},
+ F:{cx3:[0,0,0,0,0,0,135,169,207,268,328,383,444,510,607]},
+ D1:{cp3:[18,24,30,38,50,64,82,98,116,143,169,192,217,243,280],cx3:[21,28,36,44,58,75,96,115,135,167,197,223,251,281,324],
+  ap3:AL([50,64,77,91,112,132,150,169,190,218]),ax3:AL([59,75,90,106,130,154,174,197,220,253])},
+ D2:{cp3:[19,24,33,41,54,70,92,110,130,162,193,220,246,278,320],cx3:[23,30,39,49,65,84,107,129,153,188,226,257,287,324,375],
+  ap3:AL([53,69,83,99,122,148,169,189,214,250]),ax3:AL([64,82,98,117,144,172,197,220,250,290])}};
+// Direnç 20 °C (Ω/km), IEC 60228
+const R={c:[12.1,7.41,4.61,3.08,1.83,1.15,.727,.524,.387,.268,.193,.153,.124,.0991,.0754],f:[13.3,7.98,4.95,3.3,1.91,1.21,.78,.554,.386,.272,.206,.161,.129,.106,.0801],a:AL([1.91,1.2,.868,.641,.443,.32,.253,.206,.164,.125])};
+// Büyük kesitte alternatif akım direnci daha yüksektir (deri etkisi)
+const DE={c:{120:1.011,150:1.012,185:1.014,240:1.03,300:1.047,400:1.07},a:{185:1.006,240:1.013,300:1.018,400:1.018}};
+// 20,3/35 kV tek damarlı, üçgen dizilim, üretici katalog değerleri (toprak 1 K·m/W)
+const M={S:[35,50,70,95,120,150,185,240,300,400],ek:[16,16,16,16,16,25,25,25,25,35],L:[.51,.49,.46,.44,.42,.41,.39,.38,.37,.35],
+ c:{D2:[190,225,275,330,375,420,470,550,586,660],E:[198,238,296,361,417,473,543,641,735,845],R:[.524,.387,.268,.193,.153,.124,.0991,.0754,.0601,.047]},
+ a:{D2:[135,175,210,255,290,320,365,425,475,540],E:[154,184,230,280,324,368,424,502,565,660],R:[.868,.641,.443,.32,.253,.206,.164,.125,.1,.0788]}};
+const HT={10:[1.22,1.15],15:[1.17,1.12],20:[1.12,1.08],25:[1.06,1.04],30:[1,1],35:[.94,.96],40:[.87,.91],45:[.79,.87],50:[.71,.82],55:[.61,.76],60:[.5,.71]};
+const TT={10:[1.1,1.07],15:[1.05,1.04],20:[1,1],25:[.95,.96],30:[.89,.93],35:[.84,.89],40:[.77,.85]};
+// Normal nemli toprak (1 K·m/W) çarpanı. D1: IEC 60364-5-52. D2: üretici/VDE 0276 toprak tablolarını aşmayacak değer
+const NT={D1:[1.18,1.18],D2:[1.39,1.3]};
+const G={B1:[1,.8,.7,.65,.6,.57,.54,.52,.5],C:[1,.85,.79,.75,.73,.72,.72,.71,.7],E:[1,.88,.82,.77,.75,.73,.73,.72,.72],D1:[1,.85,.75,.7,.65,.6,.57,.54,.52],D2:[1,.75,.65,.6,.55,.5,.45,.43,.41]};G.B2=G.B1;G.F=G.E;
+const FU=[10,16,20,25,32,40,50,63,80,100,125,160,200,250,315,400,500,630,800,1000,1250,1600,2000];
+const DOS={B1:'Boru içi',B2:'Boru içi',C:'Duvar üstü',E:'Kablo tavası',F:'Kablo tavası, üçgen dizili',D1:'Toprakta boru',D2:'Toprağa gömülü'};
+const TIP={
+ NYA:{tek:1,ad:'NYA / NYAF',h:'Bakır, PVC, tek damarlı. Yalnızca boru içinde.',m:'c',y:'p',r:'f',d:['B1'],lo:0,hi:14},
+ NYM:{ad:'NYM',h:'Bakır, PVC. Bina içi tesisat, toprağa döşenmez.',m:'c',y:'p',r:'c',d:['B2','C','E'],lo:0,hi:7},
+ NYY:{ad:'NYY',h:'Bakır, PVC. Bina içi, tava ve toprak.',m:'c',y:'p',r:'c',d:['E','C','B2','D1','D2'],lo:0,hi:14},
+ N2XH:{ad:'N2XH',h:'Bakır, halojensiz. AVM ve hastane gibi kalabalık yapılar.',m:'c',y:'x',r:'c',d:['E','C','B2'],lo:0,hi:14},
+ N2XH1:{ad:'N2XH tek damarlı',h:'Bakır, halojensiz, her faz ayrı kablo. Trafo ve ana pano çıkışı. 25 mm²’den başlar.',m:'c',y:'x',r:'c',tek:1,x:.09,d:['F'],lo:6,hi:14},
+ N2XY:{ad:'N2XY',h:'Bakır, XLPE. NYY’den fazla akım taşır.',m:'c',y:'x',r:'c',d:['E','C','B2','D1','D2'],lo:0,hi:14},
+ NAYY:{ad:'NAYY',h:'Alüminyum, PVC. 16 mm²’den başlar.',m:'a',y:'p',r:'a',d:['E','C','B2','D1','D2'],lo:5,hi:14},
+ NA2XY:{ad:'NA2XY',h:'Alüminyum, XLPE. 16 mm²’den başlar.',m:'a',y:'x',r:'a',d:['E','C','B2','D1','D2'],lo:5,hi:14},
+ N2XSY:{ad:'N2XSY 33 kV',h:'Bakır, 20,3/35 kV, tek damarlı üç kablo.',m:'c',y:'x',mv:1,d:['D2','E']},
+ NA2XSY:{ad:'NA2XSY 33 kV',h:'Alüminyum, 20,3/35 kV, tek damarlı üç kablo.',m:'a',y:'x',mv:1,d:['D2','E']}};
+const COS=[['1','Isıtıcı','Akımın tamamı işe dönüşür.'],['0.95','Kompanzasyonlu','Kompanzasyon panosu varsa bunu seçin.'],['0.9','Karışık yük','Emin değilseniz bunu seçin.'],['0.8','Motor, pompa','kW, motor etiketindeki mil gücüdür. Verim %90 alınır.'],['e','Elle gir','Etikette yazan cos φ değerini girin.']];
+const KUL=[['ay','Aydınlatma, priz',1.5,'Gerilim düşümü sınırı %1,5. En küçük kesit 2,5 mm² alınır.'],['mo','Motor, makine',3,'Gerilim düşümü sınırı %3.'],['tr','Trafo ile bina arası',5,'Kendi trafosu olan yapıda sınır %5.']];
+const K={cp:115,cx:143,ap:76,ax:94};
+const $=i=>document.getElementById(i),tr=(n,d=1)=>n.toLocaleString('tr-TR',{maximumFractionDigits:d}),num=s=>{s=String(s).trim().replace(',','.');return s===''?NaN:Number(s)};
+const pe=s=>s<=16?s:s<=35?16:S.find(x=>x>=s/2);
+
+function hesap(g){
+ const t=TIP[g.tip],mv=!!t.mv,U=mv?33000:g.faz==3?400:230,uc=mv||g.faz==3;
+ const kf=uc?Math.sqrt(3):2,ki=uc?Math.sqrt(3):1,eta=g.motor?.9:1;
+ const Ib=g.br=='A'?g.yuk:g.yuk*1000/(ki*U*g.cos*eta);
+ const toprak=g.dos[0]=='D',ft=(toprak?TT:HT)[g.sic][t.y=='p'?0:1],nt=toprak&&!mv&&g.top=='n'?NT[g.dos][t.y=='p'?0:1]:1,sin=Math.sqrt(1-g.cos*g.cos);
+ const k=K[t.m+t.y],al=t.m=='a'?.00403:.00393,isi=1+al*((t.y=='p'?70:90)-20);
+ const sizes=mv?M.S:S,lo=mv?0:t.lo,hi=mv?M.S.length-1:t.hi,lim=mv?null:KUL.find(x=>x[0]==g.kul)[2];
+ const In=mv?null:FU.find(x=>x>=Ib-1e-9);
+ const ref=i=>{if(mv)return M[t.m][g.dos][i];const d=T[g.dos];return(!uc&&d[t.m+t.y+2]||d[t.m+t.y+3])[i]};
+ const ger=mv?Ib:g.kor=='n'?In*1.6/1.45:In;
+ let son=null;
+ for(let n=1;n*g.dev<=9;n++){
+  const fg=G[g.dos][n*g.dev-1];
+  const at=i=>{const s=sizes[i],r=(mv?M[t.m].R:R[t.r])[i]*isi*(DE[t.m][s]||1),x=mv?M.L[i]*.31416:t.x||.08;
+   const Iz=ref(i)*ft*nt*fg*n,dv=kf*Ib*(g.uz/1000)*(r*g.cos+x*sin)/n;
+   return{i,s,n,Iz,dv,dp:dv/U*100,r,x,ref:ref(i),fg,ft,nt,sk:g.ik?g.ik*1000*Math.sqrt(g.ts)/k:0}};
+  const c={akim:o=>(mv||In)&&o.Iz>=ger-1e-6,dusum:o=>lim===null||o.dp<=lim+1e-9,kisa:o=>o.s>=o.sk,min:o=>g.kul!='ay'||mv||o.s>=2.5};
+  const ilk={};
+  for(const a in c){ilk[a]=Infinity;for(let i=lo;i<=hi;i++)if(c[a](at(i))){ilk[a]=i;break}}
+  const ix=Math.max(...Object.values(ilk));
+  if(n>1&&!(sizes[ix]>=50)&&ix!==Infinity)break;
+  son={ilk,n};
+  if(ix!==Infinity&&n>2&&ilk.dusum==ix&&ilk.akim<ix){ilk.dusum=Infinity;break}
+  if(ix!==Infinity){const o=at(ix),neden=['akim','dusum','kisa','min'].find(a=>ilk[a]==ix);return{ok:1,...o,Ib,In,lim,neden,mv,uc,t,ger,U,isi,k,kf,ki,eta,pe:mv?null:pe(o.s)}}
+  if(ilk.kisa===Infinity)break;
+ }
+ const o=son.ilk;
+ return{ok:0,Ib,In,mv,uc,t,neden:o.kisa===Infinity?'kisa':!mv&&!In?'akim':o.akim===Infinity?'akim':'dusum'};
+}
+self.hesap=hesap;
+
+function ad(r,tip){const s=tr(r.s),p=r.n>1?r.n+' × (':'',q=r.n>1?')':'';
+ if(r.mv)return[p+'3×(1×'+s+'/'+M.ek[r.i]+')'+q+' mm²',''];
+ const f=r.uc?3:1,tek=!!TIP[tip].tek;
+ if(r.s<=16&&r.n==1)return[tek?(f+2)+'×(1×'+s+') mm²':(f+2)+'×'+s+' mm²','Nötr ve toprak dahil.'];
+ return[p+(tek?(f+1)+'×(1×'+s+')':(f+1)+'×'+s)+q+' mm²','Toprak iletkeni ayrıca '+(r.n>1?(tek?'her grup için ':'her kablo için '):'')+tr(r.pe)+' mm² ('+(r.t.m=='a'?'kabloyla aynı malzeme':'bakır')+').']}
+
+function ciz(r){
+ const cu=r.t.m=='a'?'#c9d1d8':'#d07a3c',cu2=r.t.m=='a'?'#98a4ae':'#9c5320',dol=(x,y,R)=>{let o='<circle cx="'+x+'" cy="'+y+'" r="'+R+'" fill="'+cu2+'"/>';const q=R/3;[[0,0],...[0,1,2,3,4,5].map(a=>[Math.cos(a*Math.PI/3),Math.sin(a*Math.PI/3)])].forEach(v=>o+='<circle cx="'+(x+v[0]*2*q*.97)+'" cy="'+(y+v[1]*2*q*.97)+'" r="'+q*.95+'" fill="'+cu+'"/>');return o};
+ const o=[];
+ if(r.mv){[[100,56],[58,130],[142,130]].forEach(([x,y])=>o.push('<circle cx="'+x+'" cy="'+y+'" r="41" fill="#a3271c"/><circle cx="'+x+'" cy="'+y+'" r="35" fill="#d07a3c"/><circle cx="'+x+'" cy="'+y+'" r="32" fill="#22282d"/><circle cx="'+x+'" cy="'+y+'" r="29" fill="#f3efe4"/>'+dol(x,y,12+r.i*.6)))}
+ else{const col=(r.uc?['#7a4a21','#1b1b1b','#8d959b']:['#7a4a21']).concat('#1f78c8');if(r.s<=16&&r.n==1)col.push('pe');
+  const n=col.length,yal=n>4?25:n>3?28:n>2?31:35,D=n>2?yal/Math.sin(Math.PI/n)+1:yal,ic=yal*(.42+.028*r.i),tek=!!TIP[r.tip].tek;
+  o.push('<circle cx="100" cy="100" r="96" fill="'+(tek?'#9aa3aa':r.tip=='NYM'?'#d8dcdf':r.tip=='N2XH'?'#e8762c':'#1c2125')+'"/><circle cx="100" cy="100" r="86" fill="'+(tek?'#fff':'#b9b2a4')+'"/>');
+  col.forEach((c,i)=>{const a=-Math.PI/2+i*2*Math.PI/n,x=100+D*Math.cos(a),y=100+D*Math.sin(a);
+   o.push('<circle cx="'+x+'" cy="'+y+'" r="'+yal+'" fill="'+(c=='pe'?'#e8d21f':c)+'"/>'+(c=='pe'?'<path d="M'+(x-yal)+' '+y+'a'+yal+' '+yal+' 0 0 1 '+2*yal+' 0z" fill="#2f9e44"/>':'')+dol(x,y,ic))})}
+ $('pic').innerHTML=o.join('')}
+
+const sec=n=>document.querySelector('input[name='+n+']:checked').value;
+const seg=(id,n,a,d)=>$(id).innerHTML=a.map((x,i)=>'<label><input type="radio" name="'+n+'" id="'+n+i+'" value="'+x[0]+'"'+(x[0]==d?' checked':'')+'><span>'+x[1]+'</span></label>').join('');
+$('tip').innerHTML=Object.entries(TIP).map(([k,v])=>'<option value="'+k+'">'+v.ad+'</option>').join('');$('tip').value='NYY';
+seg('cosS','cos',COS,'0.9');seg('kulS','kul',KUL,'mo');
+$('dev').innerHTML=[1,2,3,4,5,6,7,8,9].map(x=>'<option value="'+x+'">'+(x==1?'1 (tek)':x)+'</option>').join('');
+let eskiTop=null,eskiTip=null;
+function secenek(){const t=TIP[$('tip').value],d=$('dos').value;
+ if(eskiTip!==$('tip').value){$('dos').innerHTML=t.d.map(k=>'<option value="'+k+'">'+(t.mv&&k=='E'?'Kablo tavası':DOS[k])+'</option>').join('');if(t.d.includes(d))$('dos').value=d;
+  if(t.mv&&!(eskiTip&&TIP[eskiTip].mv)){$('ik').value='16';$('ts').value='1'}else if(!t.mv&&eskiTip&&TIP[eskiTip].mv){$('ik').value='';$('ts').value='0,1'}
+  if(eskiTip!==null)$('ek').open=!!t.mv||$('ek').open;eskiTip=$('tip').value}
+ const top=$('dos').value[0]=='D';
+ if(top!==eskiTop){$('sic').innerHTML=Object.keys(top?TT:HT).map(x=>'<option value="'+x+'">'+x+' °C</option>').join('');$('sic').value=top?'20':'30';$('sicL').textContent=top?'Toprak sıcaklığı':'Ortam sıcaklığı';eskiTop=top}
+ $('topB').hidden=!top||!!t.mv;$('fazB').hidden=$('kulB').hidden=$('korB').hidden=!!t.mv;$('tipH').textContent=t.h}
+
+function yaz(){
+ secenek();const c=sec('cos'),kl=sec('kul');$('cosE').hidden=c!='e';$('cosH').textContent=COS.find(x=>x[0]==c)[2];$('kulH').textContent=KUL.find(x=>x[0]==kl)[3];
+ const g={tip:$('tip').value,faz:sec('faz'),br:sec('br'),yuk:num($('yuk').value),cos:c=='e'?num($('cosE').value):+c,motor:c=='0.8',kul:kl,uz:num($('uz').value),dev:+$('dev').value,dos:$('dos').value,sic:$('sic').value,ik:num($('ik').value)||0,ts:num($('ts').value),kor:sec('kor'),top:sec('top')};
+ const h=!(g.yuk>0)?'Yükü sayı olarak girin':!(g.uz>0)?'Uzunluğu sayı olarak girin':!(g.cos>0&&g.cos<=1)?'cos φ 0 ile 1 arasında olmalı':g.ik<0||($('ik').value.trim()&&!(num($('ik').value)>=0))?'Kısa devre akımını sayı olarak girin':'';
+ $('out').hidden=!!h;$('head').className='pad';
+ if(h){$('size').textContent='Değer eksik';$('sub').textContent=h+'.';return}
+ const r=hesap(g);r.tip=g.tip;const no=[];
+ $('head').classList.toggle('no',!r.ok);$('pic').style.display=r.ok?'':'none';$('stepB').hidden=!r.ok;
+ if(!r.ok){$('size').textContent='Uygun kesit yok';$('sub').textContent={kisa:'Bu kısa devre akımı en büyük kesit için de fazla.',akim:'Yük bu kablo için fazla.',dusum:'Hat bu yük için fazla uzun.'}[r.neden];
+  $('dl').innerHTML='<div><dt>Yük akımı</dt><dd>'+tr(r.Ib)+' A</dd></div>';$('why').textContent='';
+  no.push({kisa:'Açma süresini kısaltın veya kısa devre akımını kontrol edin.',akim:'Başka kablo tipi veya döşeme şekli deneyin. Çok yüksek akımda bara kanalı düşünün.',dusum:'Yükü daha yakın bir panodan besleyin veya başka kablo tipi deneyin.'}[r.neden])}
+ else{const[a,b]=ad(r,g.tip);$('size').textContent=a;$('sub').textContent=TIP[g.tip].ad.replace(' 33 kV','')+' uygundur.'+(b?' '+b:'');ciz(r);
+  const sat=[['Yük akımı',tr(r.Ib)+' A'],r.mv?null:['Sigorta',r.In+' A'],['Kablonun taşıyabildiği',tr(r.Iz,0)+' A'],['Gerilim düşümü',(r.dp<.01?'%0,01’den az':'%'+tr(r.dp,2))+(r.lim?' (sınır %'+tr(r.lim)+')':'')],['Kısa devre',r.sk?'Uygun, en az '+tr(r.sk,1)+' mm²':'Kontrol edilmedi']];
+  $('dl').innerHTML=sat.filter(Boolean).map(x=>'<div><dt>'+x[0]+'</dt><dd>'+x[1]+'</dd></div>').join('');
+  $('why').textContent='Kesiti belirleyen: '+{akim:'akım taşıma',dusum:'gerilim düşümü',kisa:'kısa devre',min:'en küçük kesit kuralı'}[r.neden];
+  if(!r.sk)no.push('Kısa devre için “Kısa devre ve koruma” bölümüne akımı girin.');
+  if(g.motor&&!r.mv)no.push('Motor kalkış akımı için motor koruma şalteri kullanın.');
+  if(r.n>1)no.push(r.n+(TIP[g.tip].tek?' grup':' kablo')+' paralel bağlanır. Hepsi aynı boyda ve aynı kesitte olmalı.');
+  if(TIP[g.tip].tek&&r.n>1)no.push('Her grupta L1, L2, L3 birer kablo olarak üçgen dizilir. Aynı fazın kabloları yan yana toplanmaz.');
+  if(r.mv)no.push('Ekranın kısa devre dayanımı bu hesaba dahil değildir.');
+  if(r.mv&&g.dos=='D2')no.push('Değerler nemli toprak içindir. Kuru toprakta kablo daha az akım taşır.');
+  const rf=(x,d=3)=>tr(x,d),U=r.mv?33000:r.U;
+  $('steps').innerHTML=[
+   g.br=='A'?'Yük akımı doğrudan girildi: '+tr(r.Ib)+' A':'<b>Yük akımı:</b> '+tr(g.yuk,2)+' × 1000 / ('+(r.uc?'√3 × ':'')+U+' × '+rf(g.cos)+(r.eta<1?' × 0,9 verim':'')+') = '+tr(r.Ib)+' A',
+   '<b>Akım taşıma:</b> '+(r.n>1?r.n+' × ':'')+tr(r.ref)+' A × '+rf(r.ft)+' (sıcaklık) × '+(r.nt!=1?rf(r.nt)+' (nemli toprak) × ':'')+rf(r.fg)+' (yan yana) = '+tr(r.Iz)+' A. Gereken en az '+tr(r.ger)+' A.',
+   '<b>Gerilim düşümü:</b> '+(r.uc?'√3':'2')+' × I × L × (R·cos φ + X·sin φ)'+(r.n>1?' / '+r.n:'')+' = '+tr(r.dv,r.mv?1:2)+' V. R = '+rf(r.r,4)+', X = '+rf(r.x)+' Ω/km (işletme sıcaklığında).',
+   r.sk?'<b>Kısa devre:</b> S ≥ I × √t / k = '+tr(g.ik*1000,0)+' × √'+tr(g.ts)+' / '+r.k+' = '+tr(r.sk)+' mm²':'',
+   'Akım değerleri IEC 60364-5-52’den'+(r.mv?' değil, 20,3/35 kV üretici kataloglarından':'')+(r.nt!=1&&g.dos=='D2'?', nemli toprak çarpanı üretici toprak tablolarına göre güvenli tarafta seçilmiştir':'')+', gerilim düşümü sınırları Elektrik İç Tesisleri Yönetmeliği m.57’den alınmıştır.'+(!r.uc&&(g.dos[0]=='D'||g.dos=='F'||r.t.m=='a')?' Tek fazda güvenli tarafta kalmak için üç faz akım değeri kullanıldı.':'')
+  ].filter(Boolean).map(x=>'<p>'+x+'</p>').join('')}
+ $('notes').innerHTML=no.map(x=>'<li>'+x+'</li>').join('');sakla()}
+
+const KEY='kablo-v1',ids=['tip','yuk','cosE','uz','dev','dos','sic','ik','ts'],rad=['faz','br','cos','kul','kor','top'];
+const durum=()=>({a:ids.map(i=>$(i).value),r:rad.map(sec)});
+const sakla=()=>{try{localStorage.setItem(KEY,JSON.stringify(durum()))}catch(e){}};
+function yukle(d){if(!d||!d.a||!TIP[d.a[0]])return;$('tip').value=d.a[0];secenek();$('dos').value=d.a[5];if(!$('dos').value)$('dos').selectedIndex=0;secenek();ids.forEach((i,n)=>{if(i!='tip'&&i!='dos'){const e=$(i),o=e.value;e.value=d.a[n];if(e.tagName=='SELECT'&&!e.value)e.value=o}});rad.forEach((n,i)=>d.r[i]&&document.querySelectorAll('input[name='+n+']').forEach(e=>e.checked=e.value==d.r[i]))}
+secenek();try{yukle(JSON.parse(localStorage.getItem(KEY)))}catch(e){}
+$('f').addEventListener('input',yaz);$('f').addEventListener('submit',e=>{e.preventDefault();document.activeElement.blur()});
+yaz();
+if('serviceWorker'in navigator&&location.protocol=='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script></body></html>
