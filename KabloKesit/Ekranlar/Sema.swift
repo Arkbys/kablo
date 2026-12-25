@@ -98,7 +98,7 @@ struct SemaGorunumu: View {
             }
             .buttonStyle(Basilabilir()).padding(.leading, 18).accessibilityIdentifier("koruma")
         }
-        .frame(height: 112)
+        .frame(height: s.bulutlar.contains(.salter) ? 134 : 112)
         .overlay { bulut(.salter) }
     }
     private var salterYazi: String {
@@ -127,21 +127,21 @@ struct SemaGorunumu: View {
                 Spacer(minLength: s.bulutlar.contains(.kablo) ? 24 : 4)
                 Button { ac(.kablo) } label: {
                     VStack(alignment: .leading, spacing: 0) {
-                        Text(s.kabloAdi).font(.cizim(94, true)).foregroundStyle(s.kesit == nil ? Color.hata : .kabloSari).lineLimit(1).minimumScaleFactor(0.35)
-                            .contentTransition(.numericText()).padding(.vertical, -22)
+                        Text(s.kabloAdi).font(.cizim(adBoyu, true)).foregroundStyle(s.kesit == nil ? Color.hata : .kabloSari).lineLimit(1).minimumScaleFactor(0.35)
+                            .contentTransition(.numericText()).padding(.vertical, -adBoyu * 0.28)
                         (Text("mm² ").foregroundStyle(Color.kabloSari) + Text(s.veri.tip.ad).foregroundStyle(Color.dokun)).font(.cizim(26, true)).lineLimit(1).minimumScaleFactor(0.7)
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
                 }
                 .buttonStyle(Basilabilir()).accessibilityIdentifier("kablo").accessibilityLabel("\(s.veri.tip.ad) \(s.kabloAdi) mm²")
-                VStack(alignment: .leading, spacing: 3) {
+                VStack(alignment: .leading, spacing: -4) {
                     if let t = toprak { Text(t) }
                     if let k = s.kesit {
                         Text("\(Yazi.sayi(k.tasir, 0)) A taşır")
                         Text("Gerilim \(Yazi.yuzde(k.dusumYuzde)) düşer")
                     }
                 }
-                .font(.cizim(21)).foregroundStyle(.white).padding(.top, 8)
+                .font(.cizim(21)).foregroundStyle(.white).padding(.top, 2)
                 Button { ac(.doseme) } label: {
                     Text(dosemeYazi).font(.cizim(21, true)).foregroundStyle(Color.dokun).multilineTextAlignment(.leading).frame(minHeight: 44)
                 }
@@ -150,15 +150,16 @@ struct SemaGorunumu: View {
             }
             .padding(.leading, 18).padding(.trailing, s.bulutlar.contains(.kablo) ? 26 : 0)
         }
-        .frame(minHeight: 236)
+        .frame(minHeight: 226)
         .overlay { bulut(.kablo) }
     }
+    private var adBoyu: CGFloat { s.kabloAdi.count <= 6 ? 94 : s.kabloAdi.count <= 9 ? 62 : 44 }
     private var toprak: String? {
         guard let g = s.girdi, let k = s.kesit, let t = Yazi.ayriToprak(g.tip, k) else { return nil }
         return "Toprak ayrıca \(Yazi.sayi(t)) mm²"
     }
     private var dosemeYazi: String {
-        var t = "\(s.veri.doseme.ad), \(s.veri.sicaklik) °C"
+        var t = "\(s.veri.doseme.ad), \(s.veri.sicaklik)\u{00A0}°C"
         if s.veri.doseme.toprakta && !s.veri.tip.ortaGerilim { t += s.veri.nemliToprak ? ", nemli toprak" : ", kuru toprak" }
         return t
     }
@@ -194,7 +195,7 @@ struct SemaGorunumu: View {
             Button { ac(.yuk) } label: {
                 HStack(spacing: 0) {
                     Canvas { c, b in cizgi(c, [(0, b.height), (hatX, 0)], .white, 1.5) }.frame(width: 100)
-                    VStack(alignment: .leading, spacing: 0) {
+                    VStack(alignment: .leading, spacing: -8) {
                         Text("\(s.veri.yuk) \(s.veri.birim.rawValue)").font(.cizim(42, true)).foregroundStyle(Color.dokun)
                         Text(yukAciklama).font(.cizim(19)).foregroundStyle(Color.soluk)
                     }

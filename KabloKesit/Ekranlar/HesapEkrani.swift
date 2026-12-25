@@ -46,13 +46,13 @@ struct HesapEkrani: View {
         Image(systemName: ad).font(.system(size: 20, weight: .medium)).foregroundStyle(.white).frame(width: 46, height: 46).contentShape(Rectangle())
     }
     private func serit(_ t: (baslik: String, alt: String, uygun: Bool)) -> some View {
-        VStack(alignment: .leading, spacing: 1) {
-            Text(t.baslik).font(.cizim(32, true))
-            Text(t.alt).font(.cizim(20, true)).fixedSize(horizontal: false, vertical: true)
+        VStack(alignment: .leading, spacing: -5) {
+            Text(t.baslik).font(.cizim(29, true))
+            Text(t.alt).font(.cizim(20, true)).lineSpacing(-4).fixedSize(horizontal: false, vertical: true)
         }
         .foregroundStyle(Color.koyu)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(.horizontal, 20).padding(.vertical, 9)
+        .padding(.horizontal, 20).padding(.vertical, 5)
         .background(t.uygun ? Color.uygunYesil : .hata)
         .dynamicTypeSize(...DynamicTypeSize.xxLarge)
         .accessibilityElement(children: .combine)
