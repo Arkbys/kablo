@@ -4,7 +4,7 @@ final class Testler: XCTestCase {
     let app = XCUIApplication()
     override func setUp() { continueAfterFailure = true; app.launch() }
     func resim(_ ad: String) {
-        let ek = ProcessInfo.processInfo.environment["SIMULATOR_MODEL_IDENTIFIER"]?.hasPrefix("iPhone14,6") == true ? "se-" : ""
+        let ek = ProcessInfo.processInfo.environment["SIMULATOR_MODEL_IDENTIFIER"] == "iPhone14,6" ? "se-" : ""
         try? FileManager.default.createDirectory(atPath: "/tmp/resim", withIntermediateDirectories: true)
         try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: "/tmp/resim/\(ek)\(ad).png"))
     }
@@ -23,21 +23,21 @@ final class Testler: XCTestCase {
         bas("doseme"); resim("06-doseme"); bas("Tamam")
         bas("koruma"); yaz("kisaDevreAlani", "16"); resim("07-koruma"); bas("Tamam"); gor("Kısa devre 16 kA")
         bas("adimlar"); resim("08-adimlar"); bas("Tamam")
-        bas("Kaydet"); yaz("Proje adı", "Samsun Havalimanı"); yaz("Hat ya da pano adı", "ADP"); app.typeText("\n"); resim("09-kaydet"); secKaydir("kaydetDugmesi")
+        bas("Kaydet"); yaz("Proje adı", "Samsun Havalimanı"); yaz("Hat ya da pano adı", "ADP"); app.typeText("\n"); sleep(1); resim("09-kaydet"); secKaydir("kaydetDugmesi")
 
         bas("sekme-Kontrol"); gor("Uygun"); resim("10-kontrol-uygun")
         bas("kablo"); app.buttons["6"].firstMatch.tap(); resim("11-kesit-sec"); secKaydir("N2XH"); bas("Tamam")
         bas("yuk"); yaz("yukAlani", "10"); bas("Tamam"); bas("uzunluk"); yaz("uzunlukAlani", "31"); bas("Tamam")
         bas("koruma"); yaz("salterAlani", "63"); bas("Tamam"); gor("En fazla 50 A şalter takın ya da kabloyu 5×10 yapın."); resim("12-kontrol-hata")
         bas("adimlar"); resim("13-kontroller"); bas("Tamam")
-        bas("Kaydet"); gor("Hattı kaydet"); yaz("Hat ya da pano adı", "K1 priz panosu"); app.typeText("\n"); secKaydir("kaydetDugmesi")
+        bas("Kaydet"); gor("Hattı kaydet"); yaz("Hat ya da pano adı", "K1 priz panosu"); app.typeText("\n"); sleep(1); secKaydir("kaydetDugmesi")
         bas("sekme-Kayıtlar"); gor("K1 priz panosu"); resim("14-kayitlar")
         app.buttons.matching(NSPredicate(format: "label CONTAINS 'ADP'")).firstMatch.tap(); sleep(1); resim("15-kayit"); bas("Şemada aç"); gor("4×70", "kayit acma")
     }
     func testB() {
         bas("sekme-Kesit bul"); bas("kablo"); secKaydir("N2XH tek damarlı"); bas("Tamam"); bas("yuk"); yaz("yukAlani", "500"); bas("Tamam"); resim("20-paralel")
         bas("kablo"); secKaydir("N2XSY 33 kV"); bas("Tamam"); bas("yuk"); yaz("yukAlani", "8000"); bas("Tamam"); resim("21-33kv")
-        bas("kablo"); app.swipeDown(); secKaydir("NYM"); bas("Tamam"); resim("22-yok")
+        bas("kablo"); secKaydir("NYM"); bas("Tamam"); resim("22-yok")
         app.terminate(); app.launch(); bas("sekme-Kayıtlar"); bas("Hakkında"); resim("23-hakkinda")
     }
 }

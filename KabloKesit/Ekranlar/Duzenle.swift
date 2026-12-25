@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// Şemada dokunulan yer
 enum Duzenle: String, Identifiable { case faz, koruma, kablo, uzunluk, doseme, yuk, adimlar, kaydet; var id: String { rawValue } }
@@ -18,8 +19,9 @@ struct DuzenlePenceresi: View {
                 VStack(alignment: .leading, spacing: 0) {
                     Text(s.kesit == nil ? s.serit?.baslik ?? "" : "\(s.kabloAdi) mm²").font(.cizim(30, true)).foregroundStyle(s.kesit == nil ? Color.hata : .kabloSari)
                     Text(altSatir(s)).font(.cizim(18)).foregroundStyle(kontrol && s.serit?.uygun == false ? Color.koruma : .soluk)
+                        .lineLimit(2).fixedSize(horizontal: false, vertical: true)
                 }
-                .lineLimit(1).minimumScaleFactor(0.6).accessibilityElement(children: .combine)
+                .accessibilityElement(children: .combine)
                 Spacer()
                 Button { kapat() } label: { Text("Tamam").font(.cizim(21, true)).foregroundStyle(Color.koyu).padding(.horizontal, 20).frame(height: 44).background(Color.kabloSari) }.buttonStyle(Basilabilir())
             }
@@ -98,6 +100,10 @@ struct SayiKutusu: View {
             HStack(alignment: .firstTextBaseline, spacing: 10) {
                 TextField("", text: $metin, prompt: Text(ipucu).foregroundStyle(Color.cizgi))
                     .font(.cizim(52, true)).foregroundStyle(Color.dokun).keyboardType(.decimalPad).focused($yaziyor)
+                    // Açık kutuya yeniden dokununca da sayının tamamı seçilir, yazılan sayı eskisine eklenmez
+                    .simultaneousGesture(TapGesture().onEnded {
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) { UIApplication.shared.sendAction(#selector(UIResponder.selectAll(_:)), to: nil, from: nil, for: nil) }
+                    })
                     .accessibilityIdentifier(kimlik).accessibilityLabel(birim.isEmpty ? baslik : "\(baslik), \(birim)")
                 Text(birim).font(.cizim(28, true)).foregroundStyle(Color.soluk)
             }

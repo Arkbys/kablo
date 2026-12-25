@@ -98,7 +98,7 @@ struct SemaGorunumu: View {
             }
             .buttonStyle(Basilabilir()).padding(.leading, 18).accessibilityIdentifier("koruma")
         }
-        .frame(height: 122)
+        .frame(height: 112)
         .overlay { bulut(.salter) }
     }
     private var salterYazi: String {
@@ -124,11 +124,11 @@ struct SemaGorunumu: View {
             }
             .frame(width: solEn)
             VStack(alignment: .leading, spacing: 0) {
-                Spacer(minLength: 6)
+                Spacer(minLength: s.bulutlar.contains(.kablo) ? 24 : 4)
                 Button { ac(.kablo) } label: {
                     VStack(alignment: .leading, spacing: 0) {
                         Text(s.kabloAdi).font(.cizim(94, true)).foregroundStyle(s.kesit == nil ? Color.hata : .kabloSari).lineLimit(1).minimumScaleFactor(0.35)
-                            .contentTransition(.numericText()).padding(.vertical, -14)
+                            .contentTransition(.numericText()).padding(.vertical, -22)
                         (Text("mm² ").foregroundStyle(Color.kabloSari) + Text(s.veri.tip.ad).foregroundStyle(Color.dokun)).font(.cizim(26, true)).lineLimit(1).minimumScaleFactor(0.7)
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -146,11 +146,11 @@ struct SemaGorunumu: View {
                     Text(dosemeYazi).font(.cizim(21, true)).foregroundStyle(Color.dokun).multilineTextAlignment(.leading).frame(minHeight: 44)
                 }
                 .buttonStyle(Basilabilir()).padding(.top, 2).accessibilityIdentifier("doseme")
-                Spacer(minLength: 6)
+                Spacer(minLength: s.bulutlar.contains(.kablo) ? 20 : 2)
             }
-            .padding(.leading, 18)
+            .padding(.leading, 18).padding(.trailing, s.bulutlar.contains(.kablo) ? 26 : 0)
         }
-        .frame(minHeight: 266)
+        .frame(minHeight: 236)
         .overlay { bulut(.kablo) }
     }
     private var toprak: String? {
@@ -201,7 +201,7 @@ struct SemaGorunumu: View {
                     .lineLimit(1).minimumScaleFactor(0.6)
                     Spacer(minLength: 0)
                 }
-                .frame(height: 86)
+                .frame(height: 80)
                 .overlay { Rectangle().strokeBorder(.white, lineWidth: 3) }
             }
             .buttonStyle(Basilabilir()).accessibilityIdentifier("yuk").accessibilityLabel("Yük \(s.veri.yuk) \(s.veri.birim.ad)")
@@ -216,7 +216,7 @@ struct SemaGorunumu: View {
 
     @ViewBuilder private func bulut(_ y: SemaVerisi.Yer) -> some View {
         if s.bulutlar.contains(y) {
-            RevizyonBulutu().stroke(Color.hata, lineWidth: 3.5).padding(.leading, 50).padding(.trailing, 2).padding(.vertical, 13)
+            RevizyonBulutu().stroke(Color.hata, lineWidth: 3.5).padding(.leading, 68).padding(.trailing, 13).padding(.vertical, 13)
                 .allowsHitTesting(false).transition(.opacity).accessibilityHidden(true)
         }
     }
