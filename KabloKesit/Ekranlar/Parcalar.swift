@@ -21,7 +21,7 @@ struct SonucBandi: View {
         .foregroundStyle(.white)
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, 20).padding(.vertical, 12)
-        .background(renk)
+        .background(renk, ignoresSafeAreaEdges: .horizontal)
         .accessibilityElement(children: .combine)
     }
 }

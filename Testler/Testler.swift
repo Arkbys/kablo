@@ -15,9 +15,7 @@ final class Testler: XCTestCase {
         let f = app.textFields[alan].firstMatch
         for _ in 0..<4 where !f.isHittable { app.swipeUp(velocity: .slow) }
         XCTAssertTrue(f.waitForExistence(timeout: 5), "alan yok: \(alan)")
-        f.tap()
-        let eski = (f.value as? String) ?? ""
-        f.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: eski.count + 1) + deger)
+        f.tap(); sleep(1); f.typeText(deger)
     }
 
     func testAkis() {
@@ -26,7 +24,7 @@ final class Testler: XCTestCase {
         app.buttons["Bitti"].firstMatch.tap()
         yaz("Uzunluk, m", "12,5"); XCTAssertTrue(var_("4×95 mm²")); app.buttons["Bitti"].firstMatch.tap()
         app.swipeUp(); app.swipeUp(); resim("3-sonuc")
-        XCTAssertTrue(var_("Kablonun taşıyabildiği"))
+        XCTAssertTrue(var_("Kablonun taşıyabildiği")); app.buttons.matching(NSPredicate(format: "label CONTAINS 'Nasıl'")).firstMatch.tap(); app.swipeUp(); resim("3b-adimlar")
         app.buttons["Kaydet"].firstMatch.tap()
         let p = app.textFields["Proje adı"]; XCTAssertTrue(p.waitForExistence(timeout: 5)); p.tap(); p.typeText("Samsun")
         let h = app.textFields["Hat ya da pano adı"]; h.tap(); h.typeText("K1"); resim("4-kaydet")
@@ -39,7 +37,22 @@ final class Testler: XCTestCase {
 
         app.tabBars.buttons["Kayıtlar"].tap(); XCTAssertTrue(var_("K1"), "kayit"); resim("7-kayitlar")
         app.staticTexts["K1"].firstMatch.tap(); XCTAssertTrue(var_("Samsun, K1")); resim("8-kayit")
+        app.buttons["Hesapta aç"].firstMatch.tap(); XCTAssertTrue(var_("4×95 mm²"), "hesapta ac")
+        app.tabBars.buttons["Kayıtlar"].tap(); if app.buttons["Paylaş"].exists == false { app.staticTexts["K1"].firstMatch.tap() }
         app.buttons["Paylaş"].firstMatch.tap(); sleep(3); resim("9-paylas")
+    }
+
+    func testKoyu() {
+        XCUIDevice.shared.appearance = .dark; sleep(2); resim("14-koyu")
+        app.swipeUp(); app.swipeUp(); app.swipeUp(); resim("15-koyu-sonuc")
+        app.tabBars.buttons["Kablo kontrol"].tap(); sleep(1); app.swipeUp(); app.swipeUp(); resim("16-koyu-kontrol")
+        XCUIDevice.shared.appearance = .light
+    }
+    /// Uygulama kapanıp açılınca değerler ve kayıtlar durmalı
+    func testZHatirla() {
+        yaz("Yük, kW", "77"); app.buttons["Bitti"].firstMatch.tap(); app.terminate(); app.launch()
+        XCTAssertEqual(app.textFields["Yük, kW"].firstMatch.value as? String, "77")
+        app.tabBars.buttons["Kayıtlar"].tap(); XCTAssertTrue(var_("Samsun"), "kayitlar kalici")
     }
 
     func testKabloTipi() {
