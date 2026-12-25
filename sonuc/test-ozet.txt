@@ -1,0 +1,17 @@
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME Testler-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER com.arkbys.kablokesit.testler.xctrunner --macro-expansion TESTPRODUCTNAME Testler --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER com.arkbys.kablokesit.testler --copy-value UIDeviceFamily /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Info.plist --outdir /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app -- /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+Test Case '-[Testler.Testler testAkis]' started.
+Test Case '-[Testler.Testler testAkis]' passed (153.036 seconds).
+Test Case '-[Testler.Testler testKabloTipi]' started.
+Test Case '-[Testler.Testler testKabloTipi]' passed (34.768 seconds).
+Test Case '-[Testler.Testler testZHatirla]' started.
+Test Case '-[Testler.Testler testZHatirla]' passed (27.737 seconds).
+	 Executed 3 tests, with 0 failures (0 unexpected) in 215.541 (215.548) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 215.541 (215.549) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 215.541 (215.551) seconds
+** TEST SUCCEEDED **
+Test Case '-[Testler.Testler testKoyu]' started.
+Test Case '-[Testler.Testler testKoyu]' passed (59.445 seconds).
+	 Executed 1 test, with 0 failures (0 unexpected) in 59.445 (59.447) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 59.445 (59.449) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 59.445 (59.450) seconds
+** TEST SUCCEEDED **

@@ -1,0 +1,1135 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test -project KabloKesit.xcodeproj -scheme Bulut -destination id=2842ADE0-EA39-4B18-B79F-3874B9EB5ECE -parallel-testing-enabled NO "-skip-testing:Testler/Testler/testKoyu" CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:2842ADE0-EA39-4B18-B79F-3874B9EB5ECE, OS:26.5, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:2842ADE0-EA39-4B18-B79F-3874B9EB5ECE, OS:26.5, name:iPhone 17 }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'Testler' in project 'KabloKesit'
+        ➜ Explicit dependency on target 'KabloKesit' in project 'KabloKesit'
+    Target 'KabloKesit' in project 'KabloKesit' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: cb01c53de5bdaf07792d5afffe31ad1e
+Build description path: /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/XCBuildData/cb01c53de5bdaf07792d5afffe31ad1e.xcbuilddata
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit-8341a952caf8e9028164f8627e7b05c1-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit-8341a952caf8e9028164f8627e7b05c1-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/empty-Testler.plist (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/empty-Testler.plist
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler.hmap (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler.DependencyStaticMetadataFileList (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler.DependencyMetadataFileList (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-project-headers.hmap (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-own-target-headers.hmap (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-generated-files.hmap (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-all-target-headers.hmap (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-all-non-framework-target-headers.hmap (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/ProductTypeInfoPlistAdditions.plist (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler_const_extract_protocols.json (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.SwiftFileList (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.SwiftConstValuesFileList (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.LinkFileList (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler-OutputFileMap.json (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit_const_extract_protocols.json (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftConstValuesFileList (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.LinkFileList (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit-OutputFileMap.json (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit.DependencyStaticMetadataFileList (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit.DependencyMetadataFileList (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-project-headers.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-own-target-headers.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-generated-files.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-all-target-headers.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-all-non-framework-target-headers.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-DebugDylibPath-normal-arm64.txt (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-DebugDylibInstallName-normal-arm64.txt (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/__preview.dylib normal (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -install_name @rpath/KabloKesit.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit_dependency_info.dat -o /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/__preview.dylib
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_output/unthinned (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_output/thinned (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets --compile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region tr --target-device iphone --minimum-deployment-target 17.0 --platform iphonesimulator --bundle-identifier com.arkbys.kablokesit --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/PrivacyInfo.xcprivacy /Users/runner/work/kablo/kablo/KabloKesit/PrivacyInfo.xcprivacy (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kablo/kablo/KabloKesit/PrivacyInfo.xcprivacy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app
+
+CompileAssetCatalogVariant thinned /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets --compile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone18,3 --filter-for-device-os-version 26.5 --development-region tr --target-device iphone --minimum-deployment-target 17.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver KabloKesit normal arm64 com.apple.xcode.tools.swift.compiler (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KabloKesit -Onone @/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -F /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit-Swift.h -working-directory /Users/runner/work/kablo/kablo -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/SwiftShims-2BL6T14A220XTWS6B3EXDW0S1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_float-DZ3YL407A5REWPL89W7PY7XJ2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_SwiftConcurrencyShims-9X365R7PVEP9NVXPDSMKHSQY8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdarg-9M2OJ633YHXRORCVX1BO16ZF8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/DeveloperToolsSupport-DYY0JWN7A4OPYMB7FG5CKB81K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stddef-203FDTYWJ8I29YU9MTZ7BT1CC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdbool-8EZVM9XF6GLZLIM93JTZLI8WW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_AvailabilityInternal-2186W89MJCAG3Z5L0HDA07NDI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ptrcheck-ALVDECC3RFQFF2WG860O7NIB5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ptrauth-4A7U5NH8URRPWEYKS22ZYI9CH.pcm
+
+LinkAssetCatalog /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-linkAssetCatalog --thinned /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app --plist-output /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Assets.car (in target 'KabloKesit' from project 'KabloKesit')
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/AppIcon76x76@2x~ipad.png (in target 'KabloKesit' from project 'KabloKesit')
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/AppIcon60x60@2x.png (in target 'KabloKesit' from project 'KabloKesit')
+
+ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Info.plist /Users/runner/work/kablo/kablo/Bilgi.plist (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-infoPlistUtility /Users/runner/work/kablo/kablo/Bilgi.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_generated_info.plist -o /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Info.plist
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_DarwinFoundation1-E8RUFM81A5R1G4UZJRZAVANRW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_DarwinFoundation2-6BE0KWH3ST3ZTCEK023PXZVV3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_limits-6NPFIWIP61PH64QPFH5MV48EA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/sys_types-50RARUTLQ3BLSZDXQ7BJ379SD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_tgmath-7WDMUF9B0WFLI666L8R769U8P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdint-BKK19M2RDX9T75VVN04TPW4J2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdatomic-3NKX9UMXLT4PAO0BLKYE6KPW6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_intrinsics-B2V1CAB57SJRY59INVGOGKMKG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_DarwinFoundation3-4X5QI5FWIYP2RSHDP8E0OJWC3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_inttypes-K9ABZBUWC7CRBT35GIMPTO3W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Darwin-AIJEWXNNG43SP39Y7HC8XSW9J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/simd-5L76ZKR3RUY7NUY1TIURY4M1J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/MachO-1F2KZG13SMKD1OXVDE9ASISGA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ObjectiveC-ELV7WJX9QG53ZI2OXI3Q6TM0W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/os_object-A1264CKCKX1LBMCZFHBCV3HBK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/os_workgroup-CZSLDBFI935ER2D2S6TWYKEEY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Dispatch-765FVIT5IOGS0UCKCI1JLWS87.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreFoundation-BMBEA3EL32R5JF2TAPV6ORGA6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/XPC-2111HZMYXMKSUZJQZ3DC4HI84.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Spatial-LIYARU4DBR6Q64GTZ4EQ5LXE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/os-6MRLGGRK4IKGWR804XW047NI4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CFNetwork-64K5639WRADDJXRA15MCW7SP7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreGraphics-8DZ9XVNVMCF9QNHO0CGGQPYM9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Security-3RG64IXSXHXK80T3UCTXXX985.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ImageIO-8VQEK4FOPQ65BYG3S580PZGRL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreText-4KNAGR3S3RDE6T2Y0Y65F2J25.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Foundation-60EOAYKY3FX5NBRO0GQ6VYQPY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/OpenGLES-7O76UXJE6YUX54RT2IZT6IZC0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/FileProvider-F2DKPXZ0HAQQ7NNJ04DLJ6QTH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/DataDetection-6OFLMJ40I8SVPVQ2EWF4GBILJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Accessibility-6QV0TK1BZ1XJUGVAKOK5W4Z5H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UserNotifications-13Y4ZT4S1ANZIQVPTIZFUFGEM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/IOSurface-3SQIUOW087Y6Q8ZEEERM142XT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UIUtilities-6UHE7D91JT25130L0QHXNAT87.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreTransferable-A31VJYDS2U8HZG52TXPVUM24J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Metal-6IR8N5E8C5J2X9JIZM5VAFRIZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreData-B2NJY208813M7X4IAUV290PXR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UniformTypeIdentifiers-EH247UFJTX5AHBVEZFTVW1YS5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/OSLog-5A5D7I9Z2X24X2B3EP2DUACUQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Symbols-8O8O2PH35I1K3Q0OVB4LMLDA8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreVideo-DAABNDWK60ARD9S8N15AJSJA1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/QuartzCore-278GTVHJG82LPX7ECJXTWM06N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreImage-E8GQG3M4JILDHBNFJ0C312G4T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/SwiftUICore-2TA3A15RKQPQU8M1QTCO4Z3MV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UIKit-38N1O6PUV89L49A668AV7E3N2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/SwiftUI-AROCO4QOJ2I1IGKGWGHHWEMST.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ KabloKesit (in target 'KabloKesit' from project 'KabloKesit')
+
+EmitSwiftModule normal arm64 (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 Compiling\ Yazi.swift,\ Durum.swift,\ KabloKesitApp.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/kablo/kablo/KabloKesit/Hesap/Yazi.swift /Users/runner/work/kablo/kablo/KabloKesit/Durum.swift /Users/runner/work/kablo/kablo/KabloKesit/KabloKesitApp.swift /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'KabloKesit' from project 'KabloKesit')
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/KabloKesit/Hesap/Yazi.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/KabloKesit/Durum.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/KabloKesit/KabloKesitApp.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 Compiling\ Parcalar.swift,\ FormVeri.swift,\ Hesap.swift,\ Tablolar.swift /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/Parcalar.swift /Users/runner/work/kablo/kablo/KabloKesit/Hesap/FormVeri.swift /Users/runner/work/kablo/kablo/KabloKesit/Hesap/Hesap.swift /Users/runner/work/kablo/kablo/KabloKesit/Hesap/Tablolar.swift (in target 'KabloKesit' from project 'KabloKesit')
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/Parcalar.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/KabloKesit/Hesap/FormVeri.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/KabloKesit/Hesap/Hesap.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/KabloKesit/Hesap/Tablolar.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 Compiling\ KabloResmi.swift,\ KayitlarEkrani.swift,\ KesitEkrani.swift,\ KontrolEkrani.swift /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/KabloResmi.swift /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/KayitlarEkrani.swift /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/KesitEkrani.swift /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/KontrolEkrani.swift (in target 'KabloKesit' from project 'KabloKesit')
+
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/KabloResmi.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/KayitlarEkrani.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/KesitEkrani.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/KontrolEkrani.swift (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for KabloKesit (in target 'KabloKesit' from project 'KabloKesit')
+
+SwiftDriverJobDiscovery normal arm64 Compiling KabloResmi.swift, KayitlarEkrani.swift, KesitEkrani.swift, KontrolEkrani.swift (in target 'KabloKesit' from project 'KabloKesit')
+
+SwiftDriver\ Compilation\ Requirements KabloKesit normal arm64 com.apple.xcode.tools.swift.compiler (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KabloKesit -Onone @/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -F /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit-Swift.h -working-directory /Users/runner/work/kablo/kablo -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/KabloKesit-Swift.h /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit-Swift.h (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit-Swift.h -o /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/KabloKesit-Swift.h
+
+SwiftDriverJobDiscovery normal arm64 Compiling Yazi.swift, Durum.swift, KabloKesitApp.swift, GeneratedAssetSymbols.swift (in target 'KabloKesit' from project 'KabloKesit')
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftdoc (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.abi.json (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+SwiftDriverJobDiscovery normal arm64 Compiling Parcalar.swift, FormVeri.swift, Hesap.swift, Tablolar.swift (in target 'KabloKesit' from project 'KabloKesit')
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftsourceinfo (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriver\ Compilation KabloKesit normal arm64 com.apple.xcode.tools.swift.compiler (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KabloKesit -Onone @/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -F /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit-Swift.h -working-directory /Users/runner/work/kablo/kablo -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/KabloKesit.debug.dylib normal (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -filelist /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.LinkFileList -install_name @rpath/KabloKesit.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule @/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/KabloKesit.debug.dylib
+
+SwiftDriver Testler normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Testler -Onone @/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler-Swift.h -working-directory /Users/runner/work/kablo/kablo -experimental-emit-module-separately -disable-cmo
+
+ConstructStubExecutorLinkFileList /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-ExecutorLinkFileList-normal-arm64.txt (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    construct-stub-executor-link-file-list /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/KabloKesit.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'KabloKesit' from project 'KabloKesit')
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/KabloKesit normal (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit-ExecutorLinkFileList-normal-arm64.txt /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/KabloKesit.debug.dylib -o /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/KabloKesit
+
+ExtractAppIntentsMetadata (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.8ngpWH/Metal.xctoolchain --module-name KabloKesit --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.arkbys.kablokesit --output /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app --target-triple arm64-apple-ios17.0-simulator --binary-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/KabloKesit --dependency-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit_dependency_info.dat --stringsdata-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit.DependencyMetadataFileList --static-metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 13:54:29.861 appintentsmetadataprocessor[8328:29139] Starting appintentsmetadataprocessor export
+2026-12-25 13:54:29.874 appintentsmetadataprocessor[8328:29139] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/KabloKesit.debug.dylib --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Frameworks --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/PlugIns --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/SystemExtensions --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.8ngpWH/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-3FVQKJWQD5HM3F8833551QPJH.pcm
+
+AppIntentsSSUTraining (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Info.plist --temp-dir-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/ssu --bundle-id com.arkbys.kablokesit --product-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app --extracted-metadata-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Metadata.appintents --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/KabloKesit.DependencyMetadataFileList --source-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Info.plist --archive-ssu-assets
+2026-12-25 13:54:29.939 appintentsnltrainingprocessor[8359:29211] Parsing options for appintentsnltrainingprocessor
+2026-12-25 13:54:29.939 appintentsnltrainingprocessor[8359:29211] Starting AppIntents SSU YAML Generation
+2026-12-25 13:54:29.945 appintentsnltrainingprocessor[8359:29211] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app
+
+Validate /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-validationUtility /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /usr/bin/touch -c /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app
+
+ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Info.plist /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/empty-Testler.plist (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-infoPlistUtility /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/empty-Testler.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Info.plist
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-IXQJYN7ZRF85UEV9RR4WL74D.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-1SALZKS7QAV2W.swiftmodule
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-3CNDIPARS6K47.swiftmodule
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Testler (in target 'Testler' from project 'KabloKesit')
+
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/Testler/Testler.swift (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftCompile normal arm64 Compiling\ Testler.swift /Users/runner/work/kablo/kablo/Testler/Testler.swift (in target 'Testler' from project 'KabloKesit')
+SwiftCompile normal arm64 /Users/runner/work/kablo/kablo/Testler/Testler.swift (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Testler (in target 'Testler' from project 'KabloKesit')
+
+SwiftDriver\ Compilation\ Requirements Testler normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Testler -Onone @/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler-Swift.h -working-directory /Users/runner/work/kablo/kablo -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/DerivedSources/Testler-Swift.h /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler-Swift.h (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler-Swift.h -o /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/DerivedSources/Testler-Swift.h
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.swiftmodule (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.swiftdoc (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.abi.json (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.swiftsourceinfo (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling Testler.swift (in target 'Testler' from project 'KabloKesit')
+
+SwiftDriver\ Compilation Testler normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Testler -Onone @/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler-Swift.h -working-directory /Users/runner/work/kablo/kablo -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Testler normal (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -bundle -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.swiftmodule @/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -o /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Testler
+
+CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Testler --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Frameworks --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/PlugIns --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/SystemExtensions --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.8ngpWH/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.8ngpWH/Metal.xctoolchain --module-name Testler --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.arkbys.kablokesit.testler --output /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest --target-triple arm64-apple-ios17.0-simulator --binary-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Testler --dependency-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler_dependency_info.dat --stringsdata-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.SwiftFileList --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler.DependencyMetadataFileList --static-metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Objects-normal/arm64/Testler.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 13:54:32.176 appintentsmetadataprocessor[8475:29521] Starting appintentsmetadataprocessor export
+2026-12-25 13:54:32.178 appintentsmetadataprocessor[8475:29521] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Info.plist --temp-dir-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/ssu --bundle-id com.arkbys.kablokesit.testler --product-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest --extracted-metadata-path /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Metadata.appintents --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/Testler.DependencyMetadataFileList --source-file /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Info.plist --archive-ssu-assets
+2026-12-25 13:54:32.227 appintentsnltrainingprocessor[8476:29522] Parsing options for appintentsnltrainingprocessor
+2026-12-25 13:54:32.228 appintentsnltrainingprocessor[8476:29522] Starting AppIntents SSU YAML Generation
+2026-12-25 13:54:32.228 appintentsnltrainingprocessor[8476:29522] No AppShortcuts found - Skipping.
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app
+
+CopyPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Info.plist /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME Testler-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER com.arkbys.kablokesit.testler.xctrunner --macro-expansion TESTPRODUCTNAME Testler --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER com.arkbys.kablokesit.testler --copy-value UIDeviceFamily /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Info.plist --outdir /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app -- /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+CopyAndPreserveArchs /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Testler-Runner (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Testler-Runner -extract arm64
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PkgInfo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks/Testing.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/Frameworks
+
+RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest
+
+Touch /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /usr/bin/touch -c /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest
+
+2026-12-25 13:55:34.815840+0000 Testler-Runner[9820:33297] [Default] Running tests...
+objc[9820]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108ec8310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108f5c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 13:56:31.879.
+Test Suite 'Testler.xctest' started at 2026-12-25 13:56:31.881.
+Test Suite 'Testler' started at 2026-12-25 13:56:31.881.
+Test Case '-[Testler.Testler testAkis]' started.
+    t =     0.00s Start Test at 2026-12-25 13:56:31.883
+    t =     4.21s Set Up
+    t =     4.21s     Open com.arkbys.kablokesit
+    t =     4.22s         Launch com.arkbys.kablokesit
+2026-12-25 13:56:37.298 xcodebuild[3476:15881] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-25 13:56:37.298 xcodebuild[3476:15881] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    16.82s             Setting up automation session
+    t =    43.74s             Wait for com.arkbys.kablokesit to idle
+    t =    53.44s Waiting 5.0s for Any (First Match) to exist
+    t =    54.45s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    54.46s         Checking existence of `Any (First Match)`
+    t =    55.74s Find the "Yük, kW" TextField
+    t =    56.49s Find the "Yük, kW" TextField
+    t =    56.99s Find the "Yük, kW" TextField
+    t =    57.44s Find the "Yük, kW" TextField
+    t =    57.88s Waiting 5.0s for "Yük, kW" TextField to exist
+    t =    58.92s     Checking `Expect predicate `existsNoRetry == 1` for object "Yük, kW" TextField`
+    t =    58.92s         Checking existence of `"Yük, kW" TextField`
+    t =    59.27s Tap "Yük, kW" TextField
+    t =    59.27s     Wait for com.arkbys.kablokesit to idle
+    t =    59.27s     Find the "Yük, kW" TextField
+    t =    59.79s     Check for interrupting elements affecting "Yük, kW" TextField
+    t =    59.99s     Synthesize event
+    t =    60.45s     Wait for com.arkbys.kablokesit to idle
+    t =    69.26s Type '120' into "Yük, kW" TextField
+    t =    69.26s     Wait for com.arkbys.kablokesit to idle
+    t =    69.27s     Find the "Yük, kW" TextField
+    t =    71.45s     Check for interrupting elements affecting "Yük, kW" TextField
+    t =    71.64s     Synthesize event
+    t =    71.93s     Wait for com.arkbys.kablokesit to idle
+    t =    72.25s Waiting 5.0s for Any (First Match) to exist
+    t =    73.26s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    73.26s         Checking existence of `Any (First Match)`
+    t =    76.42s Tap "Bitti" Button
+    t =    76.42s     Wait for com.arkbys.kablokesit to idle
+    t =    76.43s     Find the "Bitti" Button
+    t =    77.24s     Check for interrupting elements affecting "Bitti" Button
+    t =    77.37s     Synthesize event
+    t =    77.85s     Wait for com.arkbys.kablokesit to idle
+    t =    78.71s Find the "Uzunluk, m" TextField
+    t =    79.91s Find the "Uzunluk, m" TextField
+    t =    80.50s Find the "Uzunluk, m" TextField
+    t =    80.93s Find the "Uzunluk, m" TextField
+    t =    81.29s Waiting 5.0s for "Uzunluk, m" TextField to exist
+    t =    82.32s     Checking `Expect predicate `existsNoRetry == 1` for object "Uzunluk, m" TextField`
+    t =    82.32s         Checking existence of `"Uzunluk, m" TextField`
+    t =    82.62s Tap "Uzunluk, m" TextField
+    t =    82.62s     Wait for com.arkbys.kablokesit to idle
+    t =    82.63s     Find the "Uzunluk, m" TextField
+    t =    82.95s     Check for interrupting elements affecting "Uzunluk, m" TextField
+    t =    83.07s     Synthesize event
+    t =    83.41s     Wait for com.arkbys.kablokesit to idle
+    t =    84.95s Type '12,5' into "Uzunluk, m" TextField
+    t =    84.96s     Wait for com.arkbys.kablokesit to idle
+    t =    84.96s     Find the "Uzunluk, m" TextField
+    t =    85.40s     Check for interrupting elements affecting "Uzunluk, m" TextField
+    t =    85.58s     Synthesize event
+    t =    85.88s     Wait for com.arkbys.kablokesit to idle
+    t =    86.48s Waiting 5.0s for Any (First Match) to exist
+    t =    87.53s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    87.54s         Checking existence of `Any (First Match)`
+    t =    87.80s Tap "Bitti" Button
+    t =    87.80s     Wait for com.arkbys.kablokesit to idle
+    t =    87.80s     Find the "Bitti" Button
+    t =    88.34s     Check for interrupting elements affecting "Bitti" Button
+    t =    88.67s     Synthesize event
+    t =    89.07s     Wait for com.arkbys.kablokesit to idle
+    t =    89.91s Swipe up Target Application 'com.arkbys.kablokesit'
+    t =    89.91s     Wait for com.arkbys.kablokesit to idle
+    t =    89.92s     Find the Target Application 'com.arkbys.kablokesit'
+    t =    90.15s     Check for interrupting elements affecting "Kablo Kesit" Application
+    t =    90.39s     Synthesize event
+    t =    90.85s     Wait for com.arkbys.kablokesit to idle
+    t =    94.34s Swipe up Target Application 'com.arkbys.kablokesit'
+    t =    94.34s     Wait for com.arkbys.kablokesit to idle
+    t =    94.87s     Find the Target Application 'com.arkbys.kablokesit'
+    t =    95.03s     Check for interrupting elements affecting "Kablo Kesit" Application
+    t =    95.16s     Synthesize event
+    t =    95.59s     Wait for com.arkbys.kablokesit to idle
+    t =    96.78s Waiting 5.0s for Any (First Match) to exist
+    t =    97.79s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    97.79s         Checking existence of `Any (First Match)`
+    t =    98.25s Tap Button (First Match)
+    t =    98.25s     Wait for com.arkbys.kablokesit to idle
+    t =    98.26s     Find the Button (First Match)
+    t =    98.64s     Check for interrupting elements affecting "Nasıl hesaplandı?" Button
+    t =    98.74s     Synthesize event
+    t =    99.06s     Wait for com.arkbys.kablokesit to idle
+    t =    99.38s Swipe up Target Application 'com.arkbys.kablokesit'
+    t =    99.38s     Wait for com.arkbys.kablokesit to idle
+    t =    99.39s     Find the Target Application 'com.arkbys.kablokesit'
+    t =    99.57s     Check for interrupting elements affecting "Kablo Kesit" Application
+    t =    99.77s     Synthesize event
+    t =   100.20s     Wait for com.arkbys.kablokesit to idle
+    t =   101.75s Tap "Kaydet" Button
+    t =   101.75s     Wait for com.arkbys.kablokesit to idle
+    t =   101.75s     Find the "Kaydet" Button
+    t =   101.92s     Check for interrupting elements affecting "Kaydet" Button
+    t =   102.04s     Synthesize event
+    t =   102.38s     Wait for com.arkbys.kablokesit to idle
+    t =   103.50s Waiting 5.0s for "Proje adı" TextField to exist
+    t =   104.50s     Checking `Expect predicate `existsNoRetry == 1` for object "Proje adı" TextField`
+    t =   104.51s         Checking existence of `"Proje adı" TextField`
+    t =   104.71s Tap "Proje adı" TextField
+    t =   104.71s     Wait for com.arkbys.kablokesit to idle
+    t =   104.71s     Find the "Proje adı" TextField
+    t =   104.84s     Check for interrupting elements affecting "Proje adı" TextField
+    t =   104.99s     Synthesize event
+    t =   105.31s     Wait for com.arkbys.kablokesit to idle
+    t =   106.58s Type 'Samsun' into "Proje adı" TextField
+    t =   106.58s     Wait for com.arkbys.kablokesit to idle
+    t =   107.34s     Find the "Proje adı" TextField
+    t =   108.02s     Check for interrupting elements affecting "Proje adı" TextField
+    t =   108.26s     Synthesize event
+    t =   108.58s     Wait for com.arkbys.kablokesit to idle
+    t =   108.59s Tap "Hat ya da pano adı" TextField
+    t =   108.59s     Wait for com.arkbys.kablokesit to idle
+    t =   108.60s     Find the "Hat ya da pano adı" TextField
+    t =   109.15s     Check for interrupting elements affecting "Hat ya da pano adı" TextField
+    t =   109.95s     Synthesize event
+    t =   110.28s     Wait for com.arkbys.kablokesit to idle
+    t =   110.71s Type 'K1' into "Hat ya da pano adı" TextField
+    t =   110.71s     Wait for com.arkbys.kablokesit to idle
+    t =   110.72s     Find the "Hat ya da pano adı" TextField
+    t =   111.05s     Check for interrupting elements affecting "Hat ya da pano adı" TextField
+    t =   111.24s     Synthesize event
+    t =   111.49s     Wait for com.arkbys.kablokesit to idle
+    t =   111.79s Tap "Kaydet" Button
+    t =   111.79s     Wait for com.arkbys.kablokesit to idle
+    t =   111.79s     Find the "Kaydet" Button
+    t =   112.07s     Check for interrupting elements affecting "Kaydet" Button
+    t =   112.53s     Synthesize event
+    t =   112.94s     Wait for com.arkbys.kablokesit to idle
+    t =   114.03s Tap "Kablo kontrol" Button
+    t =   114.03s     Wait for com.arkbys.kablokesit to idle
+    t =   114.04s     Find the "Kablo kontrol" Button
+    t =   114.31s     Check for interrupting elements affecting "checkmark.shield" Button
+    t =   114.43s     Synthesize event
+    t =   114.75s     Wait for com.arkbys.kablokesit to idle
+    t =   116.80s Waiting 5.0s for Any (First Match) to exist
+    t =   117.85s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   117.86s         Checking existence of `Any (First Match)`
+    t =   118.68s Find the "Şalter ya da sigorta, A" TextField
+    t =   119.55s Find the "boş olabilir" TextField
+    t =   120.43s Find the "boş olabilir" TextField
+    t =   121.07s Find the "boş olabilir" TextField
+    t =   121.44s Waiting 5.0s for "boş olabilir" TextField to exist
+    t =   122.45s     Checking `Expect predicate `existsNoRetry == 1` for object "boş olabilir" TextField`
+    t =   122.45s         Checking existence of `"boş olabilir" TextField`
+    t =   122.79s Tap "boş olabilir" TextField
+    t =   122.79s     Wait for com.arkbys.kablokesit to idle
+    t =   122.79s     Find the "boş olabilir" TextField
+    t =   123.08s     Check for interrupting elements affecting "boş olabilir" TextField
+    t =   123.25s     Synthesize event
+    t =   123.57s     Wait for com.arkbys.kablokesit to idle
+    t =   125.14s Type '100' into "boş olabilir" TextField
+    t =   125.14s     Wait for com.arkbys.kablokesit to idle
+    t =   125.14s     Find the "boş olabilir" TextField
+    t =   125.41s     Check for interrupting elements affecting "boş olabilir" TextField
+    t =   125.52s     Synthesize event
+    t =   125.78s     Wait for com.arkbys.kablokesit to idle
+    t =   126.88s Waiting 5.0s for Any (First Match) to exist
+    t =   127.94s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   127.94s         Checking existence of `Any (First Match)`
+    t =   128.31s Tap "Bitti" Button
+    t =   128.31s     Wait for com.arkbys.kablokesit to idle
+    t =   128.32s     Find the "Bitti" Button
+    t =   128.63s     Check for interrupting elements affecting "Bitti" Button
+    t =   128.73s     Synthesize event
+    t =   129.05s     Wait for com.arkbys.kablokesit to idle
+    t =   129.86s Swipe up Target Application 'com.arkbys.kablokesit'
+    t =   129.86s     Wait for com.arkbys.kablokesit to idle
+    t =   129.87s     Find the Target Application 'com.arkbys.kablokesit'
+    t =   129.97s     Check for interrupting elements affecting "Kablo Kesit" Application
+    t =   130.07s     Synthesize event
+    t =   130.51s     Wait for com.arkbys.kablokesit to idle
+    t =   132.69s Swipe up Target Application 'com.arkbys.kablokesit'
+    t =   132.69s     Wait for com.arkbys.kablokesit to idle
+    t =   132.71s     Find the Target Application 'com.arkbys.kablokesit'
+    t =   132.89s     Check for interrupting elements affecting "Kablo Kesit" Application
+    t =   133.04s     Synthesize event
+    t =   133.48s     Wait for com.arkbys.kablokesit to idle
+    t =   134.96s Tap "Kayıtlar" Button
+    t =   134.96s     Wait for com.arkbys.kablokesit to idle
+    t =   135.01s     Find the "Kayıtlar" Button
+    t =   135.16s     Check for interrupting elements affecting "folder" Button
+    t =   135.28s     Synthesize event
+    t =   135.58s     Wait for com.arkbys.kablokesit to idle
+    t =   137.43s Waiting 5.0s for Any (First Match) to exist
+    t =   138.45s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   138.45s         Checking existence of `Any (First Match)`
+    t =   138.77s Tap "K1" StaticText
+    t =   138.77s     Wait for com.arkbys.kablokesit to idle
+    t =   138.78s     Find the "K1" StaticText
+    t =   138.94s     Check for interrupting elements affecting "K1" StaticText
+    t =   138.99s     Synthesize event
+    t =   139.30s     Wait for com.arkbys.kablokesit to idle
+    t =   140.33s Waiting 5.0s for Any (First Match) to exist
+    t =   141.37s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   141.37s         Checking existence of `Any (First Match)`
+    t =   141.77s Tap "Hesapta aç" Button
+    t =   141.77s     Wait for com.arkbys.kablokesit to idle
+    t =   141.78s     Find the "Hesapta aç" Button
+    t =   142.27s     Check for interrupting elements affecting "Hesapta aç" Button
+    t =   142.33s     Synthesize event
+    t =   142.66s     Wait for com.arkbys.kablokesit to idle
+    t =   143.49s Waiting 5.0s for Any (First Match) to exist
+    t =   144.53s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   144.53s         Checking existence of `Any (First Match)`
+    t =   144.77s Tap "Kayıtlar" Button
+    t =   144.77s     Wait for com.arkbys.kablokesit to idle
+    t =   144.78s     Find the "Kayıtlar" Button
+    t =   144.94s     Check for interrupting elements affecting "folder" Button
+    t =   145.06s     Synthesize event
+    t =   145.39s     Wait for com.arkbys.kablokesit to idle
+    t =   146.73s Checking existence of `"Paylaş" Button`
+    t =   146.83s Tap "Paylaş" Button
+    t =   146.83s     Wait for com.arkbys.kablokesit to idle
+    t =   146.83s     Find the "Paylaş" Button
+    t =   147.15s     Check for interrupting elements affecting "Paylaş" Button
+    t =   147.25s     Synthesize event
+    t =   147.59s     Wait for com.arkbys.kablokesit to idle
+    t =   152.09s Tear Down
+Test Case '-[Testler.Testler testAkis]' passed (153.036 seconds).
+Test Case '-[Testler.Testler testKabloTipi]' started.
+    t =     0.00s Start Test at 2026-12-25 13:59:04.925
+    t =     0.13s Set Up
+    t =     0.14s     Open com.arkbys.kablokesit
+    t =     0.14s         Launch com.arkbys.kablokesit
+    t =     0.14s             Terminate com.arkbys.kablokesit:13266
+2026-12-25 13:59:07.248 xcodebuild[3476:15881] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-25 13:59:07.249 xcodebuild[3476:15881] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     3.44s             Setting up automation session
+    t =     5.64s             Wait for com.arkbys.kablokesit to idle
+    t =     8.84s Tap Button (First Match)
+    t =     8.84s     Wait for com.arkbys.kablokesit to idle
+    t =     8.84s     Find the Button (First Match)
+    t =    10.56s     Check for interrupting elements affecting "Kablo tipi, NYY" Button
+    t =    10.69s     Synthesize event
+    t =    11.02s     Wait for com.arkbys.kablokesit to idle
+    t =    12.77s Tap "N2XH tek damarlı" Button
+    t =    12.77s     Wait for com.arkbys.kablokesit to idle
+    t =    12.78s     Find the "N2XH tek damarlı" Button
+    t =    13.02s     Check for interrupting elements affecting "N2XH tek damarlı" Button
+    t =    13.17s     Synthesize event
+    t =    13.51s     Wait for com.arkbys.kablokesit to idle
+    t =    15.20s Waiting 5.0s for Any (First Match) to exist
+    t =    16.25s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    16.25s         Checking existence of `Any (First Match)`
+    t =    16.62s Tap Button (First Match)
+    t =    16.62s     Wait for com.arkbys.kablokesit to idle
+    t =    16.62s     Find the Button (First Match)
+    t =    17.14s     Check for interrupting elements affecting "Kablo tipi, N2XH tek damarlı" Button
+    t =    17.25s     Synthesize event
+    t =    17.57s     Wait for com.arkbys.kablokesit to idle
+    t =    19.99s Tap "N2XSY 33 kV" Button
+    t =    20.00s     Wait for com.arkbys.kablokesit to idle
+    t =    20.00s     Find the "N2XSY 33 kV" Button
+    t =    20.23s     Check for interrupting elements affecting "N2XSY 33 kV" Button
+    t =    20.37s     Synthesize event
+    t =    20.68s     Wait for com.arkbys.kablokesit to idle
+    t =    22.43s Waiting 5.0s for Any (First Match) to exist
+    t =    23.48s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    23.48s         Checking existence of `Any (First Match)`
+    t =    23.98s Tap Button (First Match)
+    t =    23.98s     Wait for com.arkbys.kablokesit to idle
+    t =    23.98s     Find the Button (First Match)
+    t =    24.40s     Check for interrupting elements affecting "Kablo tipi, N2XSY 33 kV" Button
+    t =    24.50s     Synthesize event
+    t =    24.84s     Wait for com.arkbys.kablokesit to idle
+    t =    27.22s Tap "NYY" Button
+    t =    27.22s     Wait for com.arkbys.kablokesit to idle
+    t =    27.22s     Find the "NYY" Button
+    t =    27.31s     Check for interrupting elements affecting "NYY" Button
+    t =    27.44s     Synthesize event
+    t =    27.76s     Wait for com.arkbys.kablokesit to idle
+    t =    29.84s Tap "Hakkında" Button
+    t =    29.85s     Wait for com.arkbys.kablokesit to idle
+    t =    29.86s     Find the "Hakkında" Button
+    t =    30.09s     Check for interrupting elements affecting "Hakkında" Button
+    t =    30.20s     Synthesize event
+    t =    30.52s     Wait for com.arkbys.kablokesit to idle
+    t =    31.62s Waiting 5.0s for Any (First Match) to exist
+    t =    32.66s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    32.66s         Checking existence of `Any (First Match)`
+    t =    34.51s Tear Down
+Test Case '-[Testler.Testler testKabloTipi]' passed (34.768 seconds).
+Test Case '-[Testler.Testler testZHatirla]' started.
+    t =     0.00s Start Test at 2026-12-25 13:59:39.692
+    t =     0.04s Set Up
+    t =     0.04s     Open com.arkbys.kablokesit
+    t =     0.04s         Launch com.arkbys.kablokesit
+    t =     0.04s             Terminate com.arkbys.kablokesit:18005
+2026-12-25 13:59:40.794 xcodebuild[3476:15881] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-25 13:59:40.794 xcodebuild[3476:15881] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     2.38s             Setting up automation session
+    t =     4.11s             Wait for com.arkbys.kablokesit to idle
+    t =     7.07s Find the "Yük, kW" TextField
+    t =     7.97s Find the "Yük, kW" TextField
+    t =     8.44s Find the "Yük, kW" TextField
+    t =     8.81s Find the "Yük, kW" TextField
+    t =     9.27s Waiting 5.0s for "Yük, kW" TextField to exist
+    t =    10.32s     Checking `Expect predicate `existsNoRetry == 1` for object "Yük, kW" TextField`
+    t =    10.32s         Checking existence of `"Yük, kW" TextField`
+    t =    10.68s Tap "Yük, kW" TextField
+    t =    10.69s     Wait for com.arkbys.kablokesit to idle
+    t =    10.69s     Find the "Yük, kW" TextField
+    t =    11.00s     Check for interrupting elements affecting "Yük, kW" TextField
+    t =    11.10s     Synthesize event
+    t =    11.42s     Wait for com.arkbys.kablokesit to idle
+    t =    13.61s Type '77' into "Yük, kW" TextField
+    t =    13.61s     Wait for com.arkbys.kablokesit to idle
+    t =    13.61s     Find the "Yük, kW" TextField
+    t =    14.02s     Check for interrupting elements affecting "Yük, kW" TextField
+    t =    14.16s     Synthesize event
+    t =    14.43s     Wait for com.arkbys.kablokesit to idle
+    t =    14.46s Tap "Bitti" Button
+    t =    14.46s     Wait for com.arkbys.kablokesit to idle
+    t =    14.55s     Find the "Bitti" Button
+    t =    14.92s     Check for interrupting elements affecting "Bitti" Button
+    t =    15.05s     Synthesize event
+    t =    15.35s     Wait for com.arkbys.kablokesit to idle
+    t =    16.22s Terminate com.arkbys.kablokesit:18999
+    t =    17.25s Open com.arkbys.kablokesit
+    t =    17.25s     Launch com.arkbys.kablokesit
+2026-12-25 13:59:56.971 xcodebuild[3476:15881] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-25 13:59:56.971 xcodebuild[3476:15881] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    17.97s         Setting up automation session
+    t =    19.78s         Wait for com.arkbys.kablokesit to idle
+    t =    22.82s Find the "Yük, kW" TextField
+    t =    23.47s Tap "Kayıtlar" Button
+    t =    23.47s     Wait for com.arkbys.kablokesit to idle
+    t =    23.47s     Find the "Kayıtlar" Button
+    t =    23.66s     Check for interrupting elements affecting "Kayıtlar" Button
+    t =    23.84s     Synthesize event
+    t =    24.17s     Wait for com.arkbys.kablokesit to idle
+    t =    25.95s Waiting 5.0s for Any (First Match) to exist
+    t =    26.99s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    26.99s         Checking existence of `Any (First Match)`
+    t =    27.46s Tear Down
+Test Case '-[Testler.Testler testZHatirla]' passed (27.737 seconds).
+Test Suite 'Testler' passed at 2026-12-25 14:00:07.429.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 215.541 (215.548) seconds
+Test Suite 'Testler.xctest' passed at 2026-12-25 14:00:07.430.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 215.541 (215.549) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 14:00:07.430.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 215.541 (215.551) seconds
+2026-12-25 14:00:54.610 xcodebuild[3476:15881] [MT] IDETestOperationsObserverDebug: 382.015 elapsed -- Testing started completed.
+2026-12-25 14:00:54.612 xcodebuild[3476:15881] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 14:00:54.612 xcodebuild[3476:15881] [MT] IDETestOperationsObserverDebug: 382.015 sec, +382.015 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Logs/Test/Test-Bulut-2026.12.25_13-51-58-+0000.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test -project KabloKesit.xcodeproj -scheme Bulut -destination id=2842ADE0-EA39-4B18-B79F-3874B9EB5ECE -parallel-testing-enabled NO "-only-testing:Testler/Testler/testKoyu" CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:2842ADE0-EA39-4B18-B79F-3874B9EB5ECE, OS:26.5, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:2842ADE0-EA39-4B18-B79F-3874B9EB5ECE, OS:26.5, name:iPhone 17 }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'Testler' in project 'KabloKesit'
+        ➜ Explicit dependency on target 'KabloKesit' in project 'KabloKesit'
+    Target 'KabloKesit' in project 'KabloKesit' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: c01316613ea0c6cf84bb901d88c12f13
+Build description path: /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/XCBuildData/c01316613ea0c6cf84bb901d88c12f13.xcbuilddata
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Info.plist /Users/runner/work/kablo/kablo/Bilgi.plist (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-infoPlistUtility /Users/runner/work/kablo/kablo/Bilgi.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/assetcatalog_generated_info.plist -o /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Info.plist
+
+CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/KabloKesit.debug.dylib --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Frameworks --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/PlugIns --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/SystemExtensions --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.8ngpWH/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/KabloKesit.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/KabloKesit.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Info.plist /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/empty-Testler.plist (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-infoPlistUtility /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/empty-Testler.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Info.plist
+
+CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest (in target 'Testler' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Testler --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Frameworks --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/PlugIns --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/SystemExtensions --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.8ngpWH/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Products/Debug-iphonesimulator/Testler-Runner.app/PlugIns/Testler.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Build/Intermediates.noindex/KabloKesit.build/Debug-iphonesimulator/Testler.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+2026-12-25 14:01:30.738166+0000 Testler-Runner[22891:68177] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-25 14:01:33.902.
+Test Suite 'Testler.xctest' started at 2026-12-25 14:01:33.903.
+Test Suite 'Testler' started at 2026-12-25 14:01:33.903.
+Test Case '-[Testler.Testler testKoyu]' started.
+    t =     0.00s Start Test at 2026-12-25 14:01:33.904
+    t =     0.24s Set Up
+    t =     0.24s     Open com.arkbys.kablokesit
+    t =     0.24s         Launch com.arkbys.kablokesit
+2026-12-25 14:01:35.215 xcodebuild[22128:66194] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-25 14:01:35.215 xcodebuild[22128:66194] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    21.50s             Setting up automation session
+objc[22891]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106848310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1068d0398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =    30.71s             Wait for com.arkbys.kablokesit to idle
+    t =    40.00s Swipe up Target Application 'com.arkbys.kablokesit'
+    t =    40.00s     Wait for com.arkbys.kablokesit to idle
+    t =    40.01s     Find the Target Application 'com.arkbys.kablokesit'
+    t =    40.37s     Check for interrupting elements affecting "Kablo Kesit" Application
+    t =    40.58s     Synthesize event
+    t =    41.05s     Wait for com.arkbys.kablokesit to idle
+    t =    43.86s Swipe up Target Application 'com.arkbys.kablokesit'
+    t =    43.86s     Wait for com.arkbys.kablokesit to idle
+    t =    43.87s     Find the Target Application 'com.arkbys.kablokesit'
+    t =    44.04s     Check for interrupting elements affecting "Kablo Kesit" Application
+    t =    44.16s     Synthesize event
+    t =    44.59s     Wait for com.arkbys.kablokesit to idle
+    t =    46.27s Swipe up Target Application 'com.arkbys.kablokesit'
+    t =    46.27s     Wait for com.arkbys.kablokesit to idle
+    t =    46.27s     Find the Target Application 'com.arkbys.kablokesit'
+    t =    46.41s     Check for interrupting elements affecting "Kablo Kesit" Application
+    t =    46.52s     Synthesize event
+    t =    46.97s     Wait for com.arkbys.kablokesit to idle
+    t =    47.85s Tap "Kablo kontrol" Button
+    t =    47.85s     Wait for com.arkbys.kablokesit to idle
+    t =    48.17s     Find the "Kablo kontrol" Button
+    t =    48.38s     Check for interrupting elements affecting "Kablo kontrol" Button
+    t =    48.52s     Synthesize event
+    t =    48.86s     Wait for com.arkbys.kablokesit to idle
+    t =    52.44s Swipe up Target Application 'com.arkbys.kablokesit'
+    t =    52.44s     Wait for com.arkbys.kablokesit to idle
+    t =    52.44s     Find the Target Application 'com.arkbys.kablokesit'
+    t =    52.68s     Check for interrupting elements affecting "Kablo Kesit" Application
+    t =    52.81s     Synthesize event
+    t =    53.25s     Wait for com.arkbys.kablokesit to idle
+    t =    56.04s Swipe up Target Application 'com.arkbys.kablokesit'
+    t =    56.04s     Wait for com.arkbys.kablokesit to idle
+    t =    56.05s     Find the Target Application 'com.arkbys.kablokesit'
+    t =    56.26s     Check for interrupting elements affecting "Kablo Kesit" Application
+    t =    56.38s     Synthesize event
+    t =    56.82s     Wait for com.arkbys.kablokesit to idle
+    t =    59.06s Tear Down
+Test Case '-[Testler.Testler testKoyu]' passed (59.445 seconds).
+Test Suite 'Testler' passed at 2026-12-25 14:02:33.350.
+	 Executed 1 test, with 0 failures (0 unexpected) in 59.445 (59.447) seconds
+Test Suite 'Testler.xctest' passed at 2026-12-25 14:02:33.352.
+	 Executed 1 test, with 0 failures (0 unexpected) in 59.445 (59.449) seconds
+Test Suite 'Selected tests' passed at 2026-12-25 14:02:33.352.
+	 Executed 1 test, with 0 failures (0 unexpected) in 59.445 (59.450) seconds
+2026-12-25 14:02:35.000 xcodebuild[22128:66194] [MT] IDETestOperationsObserverDebug: 76.087 elapsed -- Testing started completed.
+2026-12-25 14:02:35.000 xcodebuild[22128:66194] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-25 14:02:35.000 xcodebuild[22128:66194] [MT] IDETestOperationsObserverDebug: 76.087 sec, +76.087 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/Library/Developer/Xcode/DerivedData/KabloKesit-fjgazaijfgucgdbrobvhnebanewn/Logs/Test/Test-Bulut-2026.12.25_14-01-06-+0000.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started
