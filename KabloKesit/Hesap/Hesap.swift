@@ -206,3 +206,41 @@ extension Hesaplayici {
         return KontrolSonuc(kesit: s, yukAkimi: ib, satirlar: r, enBuyukSalter: enBuyuk)
     }
 }
+
+extension Hesaplayici {
+    /// Aynı sayıda kabloyla bütün kontrolleri geçen en küçük kesit
+    static func uygunKesit(_ k: KontrolGirdi) -> Kesit? {
+        for s in k.hat.tip.kesitler {
+            var y = k; y.mm2 = s
+            if let r = kontrol(y), r.uygun { return r.kesit }
+        }
+        return nil
+    }
+
+    /// Uygun olmayan hat için ne yapılacağını söyler
+    static func cozum(_ k: KontrolGirdi) -> String {
+        guard let s = kontrol(k), !s.uygun else { return "" }
+        func ad(_ x: Kesit) -> String { Yazi.kabloKisa(k.hat.tip, ucFaz: k.hat.ucFazli, x) }
+        guard !k.hat.tip.ortaGerilim, let sal = k.salter else {
+            return uygunKesit(k).map { "Kabloyu \(ad($0)) yapın." } ?? "Başka kablo tipi ya da paralel kablo deneyin."
+        }
+        // Yalnızca şalteri değiştirmek yetiyor mu?
+        let aday = Tablo.sigorta.filter { $0 >= s.yukAkimi - 1e-6 }
+        let salter = (sal > (s.enBuyukSalter ?? 0) ? aday.reversed() : aday).first { a in
+            var y = k; y.salter = a
+            return kontrol(y)?.uygun == true
+        }
+        var yeni = k
+        if sal < s.yukAkimi, let a = aday.first { yeni.salter = a }
+        let kablo = uygunKesit(yeni)
+        if let salter {
+            let bas = sal > salter ? "En fazla \(Yazi.sayi(salter)) A şalter takın" : "Şalteri \(Yazi.sayi(salter)) A yapın"
+            if sal > salter, let kablo { return bas + " ya da kabloyu \(ad(kablo)) yapın." }
+            return bas + "."
+        }
+        if let kablo {
+            return yeni.salter == sal ? "Kabloyu \(ad(kablo)) yapın." : "Şalteri \(Yazi.sayi(yeni.salter!)) A, kabloyu \(ad(kablo)) yapın."
+        }
+        return "Başka kablo tipi ya da paralel kablo deneyin."
+    }
+}

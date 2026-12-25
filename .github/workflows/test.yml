@@ -30,9 +30,10 @@ jobs:
         run: |
           set +e; python3 .github/sema.py
           (xcrun simctl boot $D; xcrun simctl bootstatus $D -b) > sonuc/acilis.txt 2>&1; date >> sonuc/acilis.txt
-          perl -e 'alarm 900; exec @ARGV' xcodebuild test -project KabloKesit.xcodeproj -scheme Bulut -destination "id=$D" -parallel-testing-enabled NO -skip-testing:Testler/Testler/testKoyu CODE_SIGNING_ALLOWED=NO > sonuc/test.log 2>&1; echo "test $?" | tee -a sonuc/durum.txt
-          xcrun simctl ui $D appearance dark
-          perl -e 'alarm 400; exec @ARGV' xcodebuild test -project KabloKesit.xcodeproj -scheme Bulut -destination "id=$D" -parallel-testing-enabled NO -only-testing:Testler/Testler/testKoyu CODE_SIGNING_ALLOWED=NO >> sonuc/test.log 2>&1; echo "koyu $?" | tee -a sonuc/durum.txt
+          T="xcodebuild test -project KabloKesit.xcodeproj -scheme Bulut -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=NO"
+          perl -e 'alarm 800; exec @ARGV' $T -destination "id=$D" > sonuc/test.log 2>&1; echo "test $?" | tee -a sonuc/durum.txt
+          R=$(xcrun simctl list runtimes -j | python3 -c "import json,sys;print([r['identifier'] for r in json.load(sys.stdin)['runtimes'] if r.get('platform')=='iOS' and r['isAvailable']][-1])")
+          S=$(xcrun simctl create SE com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation $R) && perl -e 'alarm 600; exec @ARGV' $T -destination "id=$S" >> sonuc/test.log 2>&1; echo "kucuk $?" | tee -a sonuc/durum.txt
           cp /tmp/resim/*.png sonuc/ 2>/dev/null
           grep -E "error:|Test Case|Executed|TEST" sonuc/test.log > sonuc/test-ozet.txt
           exit 0

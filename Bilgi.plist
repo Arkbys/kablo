@@ -8,6 +8,13 @@
 	<array>
 		<string>tr</string>
 	</array>
+	<key>UIAppFonts</key>
+	<array>
+		<string>SairaCondensed-Medium.ttf</string>
+		<string>SairaCondensed-SemiBold.ttf</string>
+	</array>
+	<key>UIUserInterfaceStyle</key>
+	<string>Dark</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 </dict>

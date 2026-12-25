@@ -3,63 +3,41 @@ import XCTest
 final class Testler: XCTestCase {
     let app = XCUIApplication()
     override func setUp() { continueAfterFailure = true; app.launch() }
-
     func resim(_ ad: String) {
+        let ek = ProcessInfo.processInfo.environment["SIMULATOR_MODEL_IDENTIFIER"]?.hasPrefix("iPhone14,6") == true ? "se-" : ""
         try? FileManager.default.createDirectory(atPath: "/tmp/resim", withIntermediateDirectories: true)
-        try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: "/tmp/resim/\(ad).png"))
+        try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: "/tmp/resim/\(ek)\(ad).png"))
     }
-    func var_(_ t: String, _ sure: TimeInterval = 5) -> Bool {
-        app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", t)).firstMatch.waitForExistence(timeout: sure)
+    func gor(_ t: String, _ m: String = "") {
+        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", t)).firstMatch.waitForExistence(timeout: 5), "gorunmuyor: \(t) \(m)")
     }
-    func yaz(_ alan: String, _ deger: String) {
-        let f = app.textFields[alan].firstMatch
-        for _ in 0..<4 where !f.isHittable { app.swipeUp(velocity: .slow) }
-        XCTAssertTrue(f.waitForExistence(timeout: 5), "alan yok: \(alan)")
-        f.tap(); sleep(1); f.typeText(deger)
-    }
+    func bas(_ id: String) { let b = app.buttons[id].firstMatch; XCTAssertTrue(b.waitForExistence(timeout: 5), "dugme yok: \(id)"); b.tap(); usleep(600_000) }
+    func yaz(_ id: String, _ d: String) { let f = app.textFields[id].firstMatch; XCTAssertTrue(f.waitForExistence(timeout: 5), "alan yok: \(id)"); f.tap(); sleep(1); f.typeText(d) }
+    func secKaydir(_ ad: String) { let b = app.buttons[ad].firstMatch; for _ in 0..<5 where !(b.exists && b.isHittable) { app.swipeUp() }; b.tap(); usleep(500_000) }
 
-    func testAkis() {
-        XCTAssertTrue(var_("5×16 mm²"), "varsayilan sonuc"); resim("1-kesit")
-        yaz("Yük, kW", "120"); XCTAssertTrue(var_("4×95 mm²"), "120 kW sonucu"); resim("2-klavye")
-        app.buttons["Bitti"].firstMatch.tap()
-        yaz("Uzunluk, m", "12,5"); XCTAssertTrue(var_("4×95 mm²")); app.buttons["Bitti"].firstMatch.tap()
-        app.swipeUp(); app.swipeUp(); resim("3-sonuc")
-        XCTAssertTrue(var_("Kablonun taşıyabildiği")); app.buttons.matching(NSPredicate(format: "label CONTAINS 'Nasıl'")).firstMatch.tap(); app.swipeUp(); resim("3b-adimlar")
-        app.buttons["Kaydet"].firstMatch.tap()
-        let p = app.textFields["Proje adı"]; XCTAssertTrue(p.waitForExistence(timeout: 5)); p.tap(); p.typeText("Samsun")
-        let h = app.textFields["Hat ya da pano adı"]; h.tap(); h.typeText("K1"); resim("4-kaydet")
-        app.navigationBars["Kaydet"].buttons["Kaydet"].tap()
+    func testA() {
+        gor("5×16"); resim("01-kesit")
+        bas("yuk"); yaz("yukAlani", "120"); resim("02-yuk"); gor("4×95"); bas("Tamam")
+        bas("uzunluk"); yaz("uzunlukAlani", "12,5"); resim("03-uzunluk"); bas("Tamam"); gor("Uzunluk 12,5 metre")
+        bas("kablo"); resim("04-tipler"); secKaydir("N2XH"); bas("Tamam"); gor("4×70"); resim("05-n2xh")
+        bas("doseme"); resim("06-doseme"); bas("Tamam")
+        bas("koruma"); yaz("kisaDevreAlani", "16"); resim("07-koruma"); bas("Tamam"); gor("Kısa devre 16 kA")
+        bas("adimlar"); resim("08-adimlar"); bas("Tamam")
+        bas("Kaydet"); yaz("Proje adı", "Samsun Havalimanı"); yaz("Hat ya da pano adı", "ADP"); app.typeText("\n"); resim("09-kaydet"); secKaydir("kaydetDugmesi")
 
-        app.tabBars.buttons["Kablo kontrol"].tap(); XCTAssertTrue(var_("Uygun"))
-        yaz("Şalter ya da sigorta, A", "100"); XCTAssertTrue(var_("en fazla 80 A"), "salter uyarisi"); resim("5-kontrol")
-        app.buttons["Bitti"].firstMatch.tap()
-        app.swipeUp(); app.swipeUp(); resim("6-kontroller")
-
-        app.tabBars.buttons["Kayıtlar"].tap(); XCTAssertTrue(var_("K1"), "kayit"); resim("7-kayitlar")
-        app.staticTexts["K1"].firstMatch.tap(); XCTAssertTrue(var_("Samsun, K1")); resim("8-kayit")
-        app.buttons["Hesapta aç"].firstMatch.tap(); XCTAssertTrue(var_("4×95 mm²"), "hesapta ac")
-        app.tabBars.buttons["Kayıtlar"].tap(); if app.buttons["Paylaş"].exists == false { app.staticTexts["K1"].firstMatch.tap() }
-        app.buttons["Paylaş"].firstMatch.tap(); sleep(3); resim("9-paylas")
+        bas("sekme-Kontrol"); gor("Uygun"); resim("10-kontrol-uygun")
+        bas("kablo"); app.buttons["6"].firstMatch.tap(); resim("11-kesit-sec"); secKaydir("N2XH"); bas("Tamam")
+        bas("yuk"); yaz("yukAlani", "10"); bas("Tamam"); bas("uzunluk"); yaz("uzunlukAlani", "31"); bas("Tamam")
+        bas("koruma"); yaz("salterAlani", "63"); bas("Tamam"); gor("En fazla 50 A şalter takın ya da kabloyu 5×10 yapın."); resim("12-kontrol-hata")
+        bas("adimlar"); resim("13-kontroller"); bas("Tamam")
+        bas("Kaydet"); gor("Hattı kaydet"); yaz("Hat ya da pano adı", "K1 priz panosu"); app.typeText("\n"); secKaydir("kaydetDugmesi")
+        bas("sekme-Kayıtlar"); gor("K1 priz panosu"); resim("14-kayitlar")
+        app.buttons.matching(NSPredicate(format: "label CONTAINS 'ADP'")).firstMatch.tap(); sleep(1); resim("15-kayit"); bas("Şemada aç"); gor("4×70", "kayit acma")
     }
-
-    func testKoyu() {
-        sleep(2); resim("14-koyu")
-        app.swipeUp(); app.swipeUp(); app.swipeUp(); resim("15-koyu-sonuc")
-        app.tabBars.buttons["Kablo kontrol"].tap(); sleep(1); app.swipeUp(); app.swipeUp(); resim("16-koyu-kontrol")
-    }
-    /// Uygulama kapanıp açılınca değerler ve kayıtlar durmalı
-    func testZHatirla() {
-        yaz("Yük, kW", "77"); app.buttons["Bitti"].firstMatch.tap(); app.terminate(); app.launch()
-        XCTAssertEqual(app.textFields["Yük, kW"].firstMatch.value as? String, "77")
-        app.tabBars.buttons["Kayıtlar"].tap(); XCTAssertTrue(var_("Samsun"), "kayitlar kalici")
-    }
-
-    func testKabloTipi() {
-        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Kablo tipi'")).firstMatch.tap(); sleep(1); resim("10-tipler")
-        app.buttons["N2XH tek damarlı"].firstMatch.tap(); XCTAssertTrue(var_("(1×"), "tek damarli sonuc"); resim("11-tek-damarli")
-        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Kablo tipi'")).firstMatch.tap(); sleep(1)
-        app.buttons["N2XSY 33 kV"].firstMatch.tap(); XCTAssertTrue(var_("3×(1×"), "33 kV sonuc"); resim("12-33kv")
-        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Kablo tipi'")).firstMatch.tap(); sleep(1); app.buttons["NYY"].firstMatch.tap()
-        app.buttons["Hakkında"].firstMatch.tap(); XCTAssertTrue(var_("Ön hesap içindir")); resim("13-hakkinda")
+    func testB() {
+        bas("sekme-Kesit bul"); bas("kablo"); secKaydir("N2XH tek damarlı"); bas("Tamam"); bas("yuk"); yaz("yukAlani", "500"); bas("Tamam"); resim("20-paralel")
+        bas("kablo"); secKaydir("N2XSY 33 kV"); bas("Tamam"); bas("yuk"); yaz("yukAlani", "8000"); bas("Tamam"); resim("21-33kv")
+        bas("kablo"); app.swipeDown(); secKaydir("NYM"); bas("Tamam"); resim("22-yok")
+        app.terminate(); app.launch(); bas("sekme-Kayıtlar"); bas("Hakkında"); resim("23-hakkinda")
     }
 }

@@ -2,12 +2,13 @@ import Foundation
 
 /// Sayı ve metin biçimleri
 enum Yazi {
-    static func sayi(_ v: Double, _ basamak: Int = 1) -> String {
+    private static let bicimler: [NumberFormatter] = (0...4).map { b in
         let f = NumberFormatter()
         f.locale = Locale(identifier: "tr_TR"); f.numberStyle = .decimal
-        f.minimumFractionDigits = 0; f.maximumFractionDigits = basamak; f.roundingMode = .halfUp
-        return f.string(from: NSNumber(value: v)) ?? "\(v)"
+        f.minimumFractionDigits = 0; f.maximumFractionDigits = b; f.roundingMode = .halfUp
+        return f
     }
+    static func sayi(_ v: Double, _ basamak: Int = 1) -> String { bicimler[min(max(basamak, 0), 4)].string(from: NSNumber(value: v)) ?? "\(v)" }
     static func yuzde(_ v: Double) -> String { v < 0.01 ? "%0,01’den az" : "%" + sayi(v, 2) }
     /// "12,5" ve "12.5" kabul edilir
     static func oku(_ s: String) -> Double? {
@@ -27,6 +28,15 @@ enum Yazi {
         let ad = tek ? "\(faz + 1)×(1×\(s))" : "\(faz + 1)×\(s)"
         let her = n > 1 ? (tek ? "her grup için " : "her kablo için ") : ""
         return ("\(bas)\(ad)\(son) mm²", "Toprak iletkeni ayrıca \(her)\(sayi(topraklama(k.mm2))) mm² (\(tip.iletken == .aluminyum ? "kabloyla aynı malzeme" : "bakır")).")
+    }
+
+    /// "4×70" gibi, birimsiz
+    static func kabloKisa(_ tip: KabloTipi, ucFaz: Bool, _ k: Kesit) -> String {
+        kablo(tip, ucFaz: ucFaz, k).ad.replacingOccurrences(of: " mm²", with: "")
+    }
+    /// Ayrı çekilen toprak iletkeni (mm²). Kablonun içindeyse nil.
+    static func ayriToprak(_ tip: KabloTipi, _ k: Kesit) -> Double? {
+        tip.ortaGerilim || (k.mm2 <= 16 && k.paralel == 1) ? nil : topraklama(k.mm2)
     }
 
     static func yukYazisi(_ g: Girdi) -> String {
