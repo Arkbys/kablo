@@ -3,7 +3,10 @@ on: { push: { branches: [iphone] } }
 permissions: { contents: write }
 jobs:
   test:
-    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix: { makine: [macos-26, macos-15, macos-15-intel] }
+    runs-on: ${{ matrix.makine }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -24,7 +27,7 @@ jobs:
         run: |
           git config user.name test; git config user.email test@users.noreply.github.com
           rm -rf /tmp/g && mkdir /tmp/g && cp -r sonuc /tmp/g/ && cd /tmp/g && git init -q && git add -Af . && git -c user.name=t -c user.email=t@t commit -qm sonuc
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/iphone-derleme
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/iphone-derleme-${{ matrix.makine }}
       - name: Simulatorde dene
         timeout-minutes: 25
         run: |
@@ -42,4 +45,4 @@ jobs:
         run: |
           git config user.name test; git config user.email test@users.noreply.github.com
           rm -rf /tmp/g && mkdir /tmp/g && cp -r sonuc /tmp/g/ && cd /tmp/g && git init -q && git add -Af . && git -c user.name=t -c user.email=t@t commit -qm sonuc
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/iphone-sonuc
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/iphone-sonuc-${{ matrix.makine }}
