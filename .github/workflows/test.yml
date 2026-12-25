@@ -1,0 +1,29 @@
+name: iPhone testi
+on: { push: { branches: [iphone] } }
+permissions: { contents: write }
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Derle ve dene
+        run: |
+          set -x; mkdir -p sonuc /tmp/resim; rm -rf /tmp/resim/*
+          ls -d /Applications/Xcode*.app
+          X=$(ls -d /Applications/Xcode_[0-9]*.app | grep -vi beta | sort -V | tail -1); sudo xcode-select -s "$X"; xcodebuild -version | tee sonuc/surum.txt
+          xcrun simctl list devices available | grep iPhone | tee sonuc/cihazlar.txt
+          D=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
+          set +e
+          xcodebuild -project KabloKesit.xcodeproj -target KabloKesit -configuration Release -sdk iphoneos CODE_SIGNING_ALLOWED=NO build > sonuc/derleme.log 2>&1; echo "derleme $?" | tee sonuc/durum.txt
+          xcodebuild -project KabloKesit.xcodeproj -list > sonuc/liste.txt 2>&1
+          python3 .github/sema.py
+          xcodebuild test -project KabloKesit.xcodeproj -scheme Bulut -destination "id=$D" CODE_SIGNING_ALLOWED=NO > sonuc/test.log 2>&1; echo "test $?" | tee -a sonuc/durum.txt
+          cp /tmp/resim/*.png sonuc/ 2>/dev/null
+          grep -E "error:|warning:" sonuc/derleme.log | sort -u > sonuc/uyari.txt
+          grep -E "error:|Test Case|Executed|TEST" sonuc/test.log > sonuc/test-ozet.txt
+          exit 0
+      - name: Sonucu geri yaz
+        run: |
+          git config user.name test; git config user.email test@users.noreply.github.com
+          git checkout --orphan iphone-sonuc; git rm -rfq --cached .; git add -f sonuc; git commit -qm sonuc; git push -f origin iphone-sonuc
