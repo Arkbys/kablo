@@ -5,7 +5,7 @@ jobs:
   test:
     strategy:
       fail-fast: false
-      matrix: { makine: [macos-26, macos-15] }
+      matrix: { makine: [macos-26, macos-15, macos-15-intel] }
     runs-on: ${{ matrix.makine }}
     timeout-minutes: 60
     steps:
