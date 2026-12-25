@@ -96,9 +96,9 @@ struct SemaGorunumu: View {
                 .lineLimit(1).minimumScaleFactor(0.6)
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
-            .buttonStyle(Basilabilir()).padding(.leading, 18).accessibilityIdentifier("koruma")
+            .buttonStyle(Basilabilir()).padding(.leading, 18).padding(.vertical, s.bulutlar.contains(.salter) ? 16 : 0).accessibilityIdentifier("koruma")
         }
-        .frame(height: s.bulutlar.contains(.salter) ? 134 : 112)
+        .frame(height: s.bulutlar.contains(.salter) ? 138 : 112)
         .overlay { bulut(.salter) }
     }
     private var salterYazi: String {
@@ -217,7 +217,7 @@ struct SemaGorunumu: View {
 
     @ViewBuilder private func bulut(_ y: SemaVerisi.Yer) -> some View {
         if s.bulutlar.contains(y) {
-            RevizyonBulutu().stroke(Color.hata, lineWidth: 3.5).padding(.leading, 68).padding(.trailing, 13).padding(.vertical, 13)
+            RevizyonBulutu().stroke(Color.hata, lineWidth: 3.5).padding(.leading, 72).padding(.trailing, 13).padding(.vertical, 13)
                 .allowsHitTesting(false).transition(.opacity).accessibilityHidden(true)
         }
     }
