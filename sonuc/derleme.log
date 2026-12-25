@@ -1,0 +1,367 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project KabloKesit.xcodeproj -target KabloKesit -configuration Release -sdk iphoneos CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphoneos26.5
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'KabloKesit' in project 'KabloKesit' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 47a2427455f0b64914fe8a1bd45da050
+Build description path: /Users/runner/work/kablo/kablo/build/XCBuildData/47a2427455f0b64914fe8a1bd45da050.xcbuilddata
+CreateBuildDirectory /Users/runner/work/kablo/kablo/build
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    builtin-create-build-directory /Users/runner/work/kablo/kablo/build
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/com.apple.DeveloperTools/26.6-17F113/Xcode/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/com.apple.DeveloperTools/26.6-17F113/Xcode/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    builtin-create-build-directory /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit-8341a952caf8e9028164f8627e7b05c1-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit-8341a952caf8e9028164f8627e7b05c1-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/kablo/kablo/build/Release-iphoneos
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    builtin-create-build-directory /Users/runner/work/kablo/kablo/build/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/kablo/kablo/build/ExplicitPrecompiledModules
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    builtin-create-build-directory /Users/runner/work/kablo/kablo/build/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/kablo/kablo/build/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/kablo/kablo/KabloKesit.xcodeproj
+    builtin-create-build-directory /Users/runner/work/kablo/kablo/build/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit_const_extract_protocols.json (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftConstValuesFileList (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.LinkFileList (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-OutputFileMap.json (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit.DependencyStaticMetadataFileList (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit.DependencyMetadataFileList (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-project-headers.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-own-target-headers.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-generated-files.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-all-target-headers.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-all-non-framework-target-headers.hmap (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    write-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-all-non-framework-target-headers.hmap
+
+MkDir /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /bin/mkdir -p /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app
+
+MkDir /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_output/thinned (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /bin/mkdir -p /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_output/thinned
+
+MkDir /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_output/unthinned (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /bin/mkdir -p /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_output/unthinned
+
+GenerateAssetSymbols /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets --compile /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region tr --target-device iphone --minimum-deployment-target 17.0 --platform iphoneos --bundle-identifier com.arkbys.kablokesit --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/SairaCondensed-SemiBold.ttf /Users/runner/work/kablo/kablo/KabloKesit/Yazitipi/SairaCondensed-SemiBold.ttf (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kablo/kablo/KabloKesit/Yazitipi/SairaCondensed-SemiBold.ttf /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app
+
+CpResource /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/SairaCondensed-Medium.ttf /Users/runner/work/kablo/kablo/KabloKesit/Yazitipi/SairaCondensed-Medium.ttf (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kablo/kablo/KabloKesit/Yazitipi/SairaCondensed-Medium.ttf /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app
+
+CpResource /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/Saira-Lisans.txt /Users/runner/work/kablo/kablo/KabloKesit/Yazitipi/Saira-Lisans.txt (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kablo/kablo/KabloKesit/Yazitipi/Saira-Lisans.txt /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app
+
+CpResource /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/PrivacyInfo.xcprivacy /Users/runner/work/kablo/kablo/KabloKesit/PrivacyInfo.xcprivacy (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kablo/kablo/KabloKesit/PrivacyInfo.xcprivacy /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app
+
+CompileAssetCatalogVariant thinned /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets --compile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region tr --target-device iphone --minimum-deployment-target 17.0 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver KabloKesit normal arm64 com.apple.xcode.tools.swift.compiler (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KabloKesit -O -whole-module-optimization @/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios17.0 -g -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/kablo/kablo/build/Release-iphoneos -F /Users/runner/work/kablo/kablo/build/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/com.apple.DeveloperTools/26.6-17F113/Xcode/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-generated-files.hmap -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-own-target-headers.hmap -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-project-headers.hmap -Xcc -I/Users/runner/work/kablo/kablo/build/Release-iphoneos/include -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-Swift.h -working-directory /Users/runner/work/kablo/kablo -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation KabloKesit normal arm64 com.apple.xcode.tools.swift.compiler (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KabloKesit -O -whole-module-optimization @/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios17.0 -g -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/kablo/kablo/build/Release-iphoneos -F /Users/runner/work/kablo/kablo/build/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/com.apple.DeveloperTools/26.6-17F113/Xcode/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-generated-files.hmap -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-own-target-headers.hmap -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-project-headers.hmap -Xcc -I/Users/runner/work/kablo/kablo/build/Release-iphoneos/include -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-Swift.h -working-directory /Users/runner/work/kablo/kablo -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/ptrauth-5VC4BL0MRUZEOSUS2TL3ODZPO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_SwiftConcurrencyShims-EEQWPXUMNH0CTG2YE16YJBPOD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/SwiftShims-7U1DIK5EYTJH2CE6OVLXSTTMT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/DeveloperToolsSupport-16RRQHWQPL3D6E7ZDE4R9QIEH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_stdarg-D0WOWWPVBW1O8T8O3LAFSJ71P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/ptrcheck-9GUQ4O3I0KODASPOMHH3ZVAIA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_stdbool-5DQFERKZMR8U20PCKUTJI0KYV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_stddef-5GO2Y2D91AVUNR7J741R82QN7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_AvailabilityInternal-4AEK8ZTN73LJG28QK4HE87B6B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_float-5H24K7M4QH5Y7A9R4HBYDYD4I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_DarwinFoundation1-B6LVGZMVNVE524SMWEQ5KSA7L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_DarwinFoundation2-5H7M7SBI3U7KZKMC58HAIO8XR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_limits-B6B8Y9QZ8NLTD5T45V6RJAF4R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_stdint-A5X6EYW27XW09KCT9VR4DE2JT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_tgmath-2I7YYR14AXDUNHORJN1K2CT9P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/sys_types-EMUMNCVEJVF40R5JGUSPT1A1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_DarwinFoundation3-HY15MNQ5TYMMSTPF8F32NKCX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_intrinsics-4H7YP30U4K2QJ4O6C8ODU81WI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_stdatomic-DSWVXSOBK75WLM54R3YUNSX5T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_inttypes-EIEYC6R20T3942UXMTQFIG5DK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Darwin-2ML3FTDFFS4B80LK2YI717LHM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/simd-87R98AB2ROLSX910VNMEJ86XS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/MachO-56JK9TNKFFZM3NVORHFRW6ZLD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/ObjectiveC-9BOZXFI87J8TVTATDKJ2RQ1OR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/os_object-AUZ1WCGPE8A4YNU7YMQ56Q6P8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/os_workgroup-5G2LTB5M7FD86QCSLUH4FA58X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Spatial-5D1CRFZNAUTXK2NVPPWDB7LVA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Dispatch-EKMFBUSO7LNE9BZ7KUPE2CDNH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/XPC-F0O27ESGOVHPGEM3X1ZY9ADDJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreFoundation-AJ3L9L5MJ0P9LLP40OM3WNXD9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/os-E6LXSJ3JVL15X4NZ70XI3VZYL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreGraphics-AVS4D9VZNRDJNXAICOQWCMGEV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Security-AQILH9ADGOXAFMKUFFG0WNK0D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CFNetwork-3RS4SJZ3CF0E1T1GPXXO4OR6T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreText-AXD9VQIXSMTYFC3ETLBD0OSU0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/ImageIO-AN5WMN3FNVACOTQGVE7ADD97G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Foundation-VTQJT6NBQR3S8KWDS9FQ0AFF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/UniformTypeIdentifiers-7PAN0X529QQ0G29JV58VX9X7V.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreData-DDRE48WN25EIS4BTVTC03XEEC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/OSLog-EF8FYWRM1GJM8T95CBS5YVA0O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Symbols-BZX0W2IDZA20Q68PL0VRAJ1BZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/UIUtilities-70DWC9H3YJQHC34ZUVLOKCYCR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreTransferable-VGT6SDI8EYGX76ZNKUZRP9NX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/FileProvider-5FRZSF7Y1SDY8C1TDNZI30PZS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/DataDetection-2BXKZK5IHJP6EFV7BSR66BMTJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/UserNotifications-9NPRIXUCN7K27ES6QSOP3ODNR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/IOSurface-D2U3275EMH5ZGWFFPGDJG0EJL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Accessibility-EQBL3K3Z3KTYRB8Y9K9ENYO8N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Metal-IRI9JIGFYC7VC54RDTWMQWSN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/OpenGLES-6HK1AE33BUGPA7AJCMDD4F6QE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreVideo-4VC4JLRVTSQ5OLMFHQQR8WRV9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreImage-2RWJZTRXACRM751F9EB0IS4DS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/QuartzCore-33AL2HL7TDAIS6GG6C841SYM5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/SwiftUICore-97IQQ0A7MEY5QHD3XHU935NZM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/UIKit-77BMAQSB922KN4P7MO6GP6ZOX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/SwiftUI-2Y9CBDH9Q2PRSM6QEIZIKS57U.pcm
+
+SwiftCompile normal arm64 Compiling\ Duzenle.swift,\ Gorunum.swift,\ HesapEkrani.swift,\ Kayitlar.swift,\ Sema.swift,\ FormVeri.swift,\ Hesap.swift,\ Tablolar.swift,\ Yazi.swift,\ Durum.swift,\ KabloKesitApp.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/Duzenle.swift /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/Gorunum.swift /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/HesapEkrani.swift /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/Kayitlar.swift /Users/runner/work/kablo/kablo/KabloKesit/Ekranlar/Sema.swift /Users/runner/work/kablo/kablo/KabloKesit/Hesap/FormVeri.swift /Users/runner/work/kablo/kablo/KabloKesit/Hesap/Hesap.swift /Users/runner/work/kablo/kablo/KabloKesit/Hesap/Tablolar.swift /Users/runner/work/kablo/kablo/KabloKesit/Hesap/Yazi.swift /Users/runner/work/kablo/kablo/KabloKesit/Durum.swift /Users/runner/work/kablo/kablo/KabloKesit/KabloKesitApp.swift /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/GeneratedAssetSymbols.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/ptrauth-5VC4BL0MRUZEOSUS2TL3ODZPO.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_SwiftConcurrencyShims-EEQWPXUMNH0CTG2YE16YJBPOD.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_float-5H24K7M4QH5Y7A9R4HBYDYD4I.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/IOSurface-D2U3275EMH5ZGWFFPGDJG0EJL.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/SwiftUI-2Y9CBDH9Q2PRSM6QEIZIKS57U.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/ObjectiveC-9BOZXFI87J8TVTATDKJ2RQ1OR.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/FileProvider-5FRZSF7Y1SDY8C1TDNZI30PZS.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_stdarg-D0WOWWPVBW1O8T8O3LAFSJ71P.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_DarwinFoundation3-HY15MNQ5TYMMSTPF8F32NKCX.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreData-DDRE48WN25EIS4BTVTC03XEEC.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/XPC-F0O27ESGOVHPGEM3X1ZY9ADDJ.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/UIUtilities-70DWC9H3YJQHC34ZUVLOKCYCR.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/sys_types-EMUMNCVEJVF40R5JGUSPT1A1.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_DarwinFoundation2-5H7M7SBI3U7KZKMC58HAIO8XR.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_stdatomic-DSWVXSOBK75WLM54R3YUNSX5T.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_intrinsics-4H7YP30U4K2QJ4O6C8ODU81WI.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/os_workgroup-5G2LTB5M7FD86QCSLUH4FA58X.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/SwiftShims-7U1DIK5EYTJH2CE6OVLXSTTMT.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/ptrcheck-9GUQ4O3I0KODASPOMHH3ZVAIA.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_DarwinFoundation1-B6LVGZMVNVE524SMWEQ5KSA7L.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreVideo-4VC4JLRVTSQ5OLMFHQQR8WRV9.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_stdint-A5X6EYW27XW09KCT9VR4DE2JT.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/os_object-AUZ1WCGPE8A4YNU7YMQ56Q6P8.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/SwiftUICore-97IQQ0A7MEY5QHD3XHU935NZM.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/simd-87R98AB2ROLSX910VNMEJ86XS.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreFoundation-AJ3L9L5MJ0P9LLP40OM3WNXD9.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreTransferable-VGT6SDI8EYGX76ZNKUZRP9NX.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/OSLog-EF8FYWRM1GJM8T95CBS5YVA0O.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreText-AXD9VQIXSMTYFC3ETLBD0OSU0.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/DataDetection-2BXKZK5IHJP6EFV7BSR66BMTJ.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_stdbool-5DQFERKZMR8U20PCKUTJI0KYV.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CFNetwork-3RS4SJZ3CF0E1T1GPXXO4OR6T.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Metal-IRI9JIGFYC7VC54RDTWMQWSN.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_AvailabilityInternal-4AEK8ZTN73LJG28QK4HE87B6B.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/QuartzCore-33AL2HL7TDAIS6GG6C841SYM5.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Security-AQILH9ADGOXAFMKUFFG0WNK0D.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/os-E6LXSJ3JVL15X4NZ70XI3VZYL.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/UIKit-77BMAQSB922KN4P7MO6GP6ZOX.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Symbols-BZX0W2IDZA20Q68PL0VRAJ1BZ.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/ImageIO-AN5WMN3FNVACOTQGVE7ADD97G.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/DeveloperToolsSupport-16RRQHWQPL3D6E7ZDE4R9QIEH.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_tgmath-2I7YYR14AXDUNHORJN1K2CT9P.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Dispatch-EKMFBUSO7LNE9BZ7KUPE2CDNH.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/OpenGLES-6HK1AE33BUGPA7AJCMDD4F6QE.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreImage-2RWJZTRXACRM751F9EB0IS4DS.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/CoreGraphics-AVS4D9VZNRDJNXAICOQWCMGEV.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Darwin-2ML3FTDFFS4B80LK2YI717LHM.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_limits-B6B8Y9QZ8NLTD5T45V6RJAF4R.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Foundation-VTQJT6NBQR3S8KWDS9FQ0AFF.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Spatial-5D1CRFZNAUTXK2NVPPWDB7LVA.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/Accessibility-EQBL3K3Z3KTYRB8Y9K9ENYO8N.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_inttypes-EIEYC6R20T3942UXMTQFIG5DK.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/_Builtin_stddef-5GO2Y2D91AVUNR7J741R82QN7.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/MachO-56JK9TNKFFZM3NVORHFRW6ZLD.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/UniformTypeIdentifiers-7PAN0X529QQ0G29JV58VX9X7V.pcm /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules/UserNotifications-9NPRIXUCN7K27ES6QSOP3ODNR.pcm /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-dependencies-1.json (in target 'KabloKesit' from project 'KabloKesit')
+CompileSwift normal arm64 (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    
+
+LinkAssetCatalog /Users/runner/work/kablo/kablo/KabloKesit/Assets.xcassets (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-linkAssetCatalog --thinned /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app --plist-output /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/AppIcon60x60@2x.png (in target 'KabloKesit' from project 'KabloKesit')
+note: Emplaced /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/Assets.car (in target 'KabloKesit' from project 'KabloKesit')
+note: Emplaced /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/AppIcon76x76@2x~ipad.png (in target 'KabloKesit' from project 'KabloKesit')
+
+ProcessInfoPlistFile /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/Info.plist /Users/runner/work/kablo/kablo/Bilgi.plist (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-infoPlistUtility /Users/runner/work/kablo/kablo/Bilgi.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/assetcatalog_generated_info.plist -requiredArchitecture arm64 -o /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Compiling Duzenle.swift, Gorunum.swift, HesapEkrani.swift, Kayitlar.swift, Sema.swift, FormVeri.swift, Hesap.swift, Tablolar.swift, Yazi.swift, Durum.swift, KabloKesitApp.swift, GeneratedAssetSymbols.swift (in target 'KabloKesit' from project 'KabloKesit')
+
+SwiftDriver\ Compilation\ Requirements KabloKesit normal arm64 com.apple.xcode.tools.swift.compiler (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KabloKesit -O -whole-module-optimization @/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios17.0 -g -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/kablo/kablo/build/Release-iphoneos -F /Users/runner/work/kablo/kablo/build/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/com.apple.DeveloperTools/26.6-17F113/Xcode/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/kablo/kablo/build/SwiftExplicitPrecompiledModules -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-generated-files.hmap -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-own-target-headers.hmap -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit-project-headers.hmap -Xcc -I/Users/runner/work/kablo/kablo/build/Release-iphoneos/include -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-Swift.h -working-directory /Users/runner/work/kablo/kablo -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/KabloKesit-Swift.h /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-Swift.h (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-Swift.h -o /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/DerivedSources/KabloKesit-Swift.h
+
+Copy /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftdoc (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftdoc /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.abi.json (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.abi.json /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftsourceinfo (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftsourceinfo /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/KabloKesit normal (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/kablo/kablo/build/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/kablo/kablo/build/Release-iphoneos -F/Users/runner/work/kablo/kablo/build/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/kablo/kablo/build/Release-iphoneos -filelist /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.swiftmodule @/Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit-linker-args.resp -o /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/KabloKesit
+
+ExtractAppIntentsMetadata (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.b4sYll/Metal.xctoolchain --module-name KabloKesit --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.arkbys.kablokesit --output /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app --target-triple arm64-apple-ios17.0 --binary-file /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/KabloKesit --dependency-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit_dependency_info.dat --stringsdata-file /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftFileList --metadata-file-list /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/Objects-normal/arm64/KabloKesit.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 19:38:56.573 appintentsmetadataprocessor[2507:10753] Starting appintentsmetadataprocessor export
+2026-12-25 19:38:56.589 appintentsmetadataprocessor[2507:10753] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+GenerateDSYMFile /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app.dSYM /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/KabloKesit (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/KabloKesit -o /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app.dSYM
+
+CopySwiftLibs /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/KabloKesit --scan-folder /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/Frameworks --scan-folder /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/PlugIns --scan-folder /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/SystemExtensions --scan-folder /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/Extensions --platform iphoneos --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.b4sYll/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/Info.plist --temp-dir-path /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/ssu --bundle-id com.arkbys.kablokesit --product-path /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app --extracted-metadata-path /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/Metadata.appintents --metadata-file-list /Users/runner/work/kablo/kablo/build/KabloKesit.build/Release-iphoneos/KabloKesit.build/KabloKesit.DependencyMetadataFileList --source-file /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app/Info.plist --archive-ssu-assets
+2026-12-25 19:38:56.637 appintentsnltrainingprocessor[2509:10756] Parsing options for appintentsnltrainingprocessor
+2026-12-25 19:38:56.638 appintentsnltrainingprocessor[2509:10756] Starting AppIntents SSU YAML Generation
+2026-12-25 19:38:56.645 appintentsnltrainingprocessor[2509:10756] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-RegisterExecutionPolicyException /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app
+
+Validate /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    builtin-validationUtility /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app -validate-for-store -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app (in target 'KabloKesit' from project 'KabloKesit')
+    cd /Users/runner/work/kablo/kablo
+    /usr/bin/touch -c /Users/runner/work/kablo/kablo/build/Release-iphoneos/KabloKesit.app
+
+** BUILD SUCCEEDED **
+
