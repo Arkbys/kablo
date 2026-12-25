@@ -48,7 +48,7 @@ dl{margin:0}dl div{display:flex;justify-content:space-between;gap:16px;padding:1
   <div class="seg" role="radiogroup" aria-label="Yük birimi"><label><input type="radio" name="br" id="brk" value="kW" checked><span>kW</span></label><label><input type="radio" name="br" id="bra" value="A"><span>Amper</span></label></div></div>
  <fieldset><legend>Yük türü (cos φ)</legend><div class="seg" id="cosS"></div><p class="hint" id="cosH"></p><input type="text" inputmode="decimal" id="cosE" value="0,85" aria-label="cos φ değeri" hidden></fieldset>
  <fieldset id="kulB"><legend>Hat nereyi besliyor?</legend><div class="seg" id="kulS"></div><p class="hint" id="kulH"></p></fieldset>
- <div class="two"><div><label for="uz">Uzunluk (m)</label><input type="text" inputmode="decimal" id="uz" value="50"></div><div><label for="dev">Yan yana hat sayısı</label><select id="dev"></select></div></div>
+ <div><label for="uz">Uzunluk (m)</label><input type="text" inputmode="decimal" id="uz" value="50"></div>
  <div class="two"><div><label for="dos">Döşeme şekli</label><select id="dos"></select></div><div><label for="sic" id="sicL">Ortam sıcaklığı</label><select id="sic"></select></div></div>
  <fieldset id="topB" hidden><legend>Toprak cinsi</legend><div class="seg"><label><input type="radio" name="top" id="topk" value="k" checked><span>Kuru toprak</span></label><label><input type="radio" name="top" id="topn" value="n"><span>Normal, nemli toprak</span></label></div><p class="hint">Emin değilseniz kuru toprağı seçin. Kablo biraz kalın çıkar ama güvenli kalır.</p></fieldset>
  <details id="ek"><summary>Kısa devre ve koruma</summary><div>
@@ -164,7 +164,6 @@ const sec=n=>document.querySelector('input[name='+n+']:checked').value;
 const seg=(id,n,a,d)=>$(id).innerHTML=a.map((x,i)=>'<label><input type="radio" name="'+n+'" id="'+n+i+'" value="'+x[0]+'"'+(x[0]==d?' checked':'')+'><span>'+x[1]+'</span></label>').join('');
 $('tip').innerHTML=Object.entries(TIP).map(([k,v])=>'<option value="'+k+'">'+v.ad+'</option>').join('');$('tip').value='NYY';
 seg('cosS','cos',COS,'0.9');seg('kulS','kul',KUL,'mo');
-$('dev').innerHTML=[1,2,3,4,5,6,7,8,9].map(x=>'<option value="'+x+'">'+(x==1?'1 (tek)':x)+'</option>').join('');
 let eskiTop=null,eskiTip=null;
 function secenek(){const t=TIP[$('tip').value],d=$('dos').value;
  if(eskiTip!==$('tip').value){$('dos').innerHTML=t.d.map(k=>'<option value="'+k+'">'+(t.mv&&k=='E'?'Kablo tavası':DOS[k])+'</option>').join('');if(t.d.includes(d))$('dos').value=d;
@@ -176,7 +175,7 @@ function secenek(){const t=TIP[$('tip').value],d=$('dos').value;
 
 function yaz(){
  secenek();const c=sec('cos'),kl=sec('kul');$('cosE').hidden=c!='e';$('cosH').textContent=COS.find(x=>x[0]==c)[2];$('kulH').textContent=KUL.find(x=>x[0]==kl)[3];
- const g={tip:$('tip').value,faz:sec('faz'),br:sec('br'),yuk:num($('yuk').value),cos:c=='e'?num($('cosE').value):+c,motor:c=='0.8',kul:kl,uz:num($('uz').value),dev:+$('dev').value,dos:$('dos').value,sic:$('sic').value,ik:num($('ik').value)||0,ts:num($('ts').value),kor:sec('kor'),top:sec('top')};
+ const g={tip:$('tip').value,faz:sec('faz'),br:sec('br'),yuk:num($('yuk').value),cos:c=='e'?num($('cosE').value):+c,motor:c=='0.8',kul:kl,uz:num($('uz').value),dev:1,dos:$('dos').value,sic:$('sic').value,ik:num($('ik').value)||0,ts:num($('ts').value),kor:sec('kor'),top:sec('top')};
  const h=!(g.yuk>0)?'Yükü sayı olarak girin':!(g.uz>0)?'Uzunluğu sayı olarak girin':!(g.cos>0&&g.cos<=1)?'cos φ 0 ile 1 arasında olmalı':g.ik<0||($('ik').value.trim()&&!(num($('ik').value)>=0))?'Kısa devre akımını sayı olarak girin':'';
  $('out').hidden=!!h;$('head').className='pad';
  if(h){$('size').textContent='Değer eksik';$('sub').textContent=h+'.';return}
@@ -193,22 +192,23 @@ function yaz(){
   if(g.motor&&!r.mv)no.push('Motor kalkış akımı için motor koruma şalteri kullanın.');
   if(r.n>1)no.push(r.n+(TIP[g.tip].tek?' grup':' kablo')+' paralel bağlanır. Hepsi aynı boyda ve aynı kesitte olmalı.');
   if(TIP[g.tip].tek&&r.n>1)no.push('Her grupta L1, L2, L3 birer kablo olarak üçgen dizilir. Aynı fazın kabloları yan yana toplanmaz.');
+  no.push('Kablo tek başına döşenmiş kabul edilir.');
   if(r.mv)no.push('Ekranın kısa devre dayanımı bu hesaba dahil değildir.');
   if(r.mv&&g.dos=='D2')no.push('Değerler nemli toprak içindir. Kuru toprakta kablo daha az akım taşır.');
   const rf=(x,d=3)=>tr(x,d),U=r.mv?33000:r.U;
   $('steps').innerHTML=[
    g.br=='A'?'Yük akımı doğrudan girildi: '+tr(r.Ib)+' A':'<b>Yük akımı:</b> '+tr(g.yuk,2)+' × 1000 / ('+(r.uc?'√3 × ':'')+U+' × '+rf(g.cos)+(r.eta<1?' × 0,9 verim':'')+') = '+tr(r.Ib)+' A',
-   '<b>Akım taşıma:</b> '+(r.n>1?r.n+' × ':'')+tr(r.ref)+' A × '+rf(r.ft)+' (sıcaklık) × '+(r.nt!=1?rf(r.nt)+' (nemli toprak) × ':'')+rf(r.fg)+' (yan yana) = '+tr(r.Iz)+' A. Gereken en az '+tr(r.ger)+' A.',
+   '<b>Akım taşıma:</b> '+(r.n>1?r.n+' × ':'')+tr(r.ref)+' A × '+rf(r.ft)+' (sıcaklık)'+(r.nt!=1?' × '+rf(r.nt)+' (nemli toprak)':'')+(r.fg!=1?' × '+rf(r.fg)+' (paralel kablo)':'')+' = '+tr(r.Iz)+' A. Gereken en az '+tr(r.ger)+' A.',
    '<b>Gerilim düşümü:</b> '+(r.uc?'√3':'2')+' × I × L × (R·cos φ + X·sin φ)'+(r.n>1?' / '+r.n:'')+' = '+tr(r.dv,r.mv?1:2)+' V. R = '+rf(r.r,4)+', X = '+rf(r.x)+' Ω/km (işletme sıcaklığında).',
    r.sk?'<b>Kısa devre:</b> S ≥ I × √t / k = '+tr(g.ik*1000,0)+' × √'+tr(g.ts)+' / '+r.k+' = '+tr(r.sk)+' mm²':'',
    'Akım değerleri IEC 60364-5-52’den'+(r.mv?' değil, 20,3/35 kV üretici kataloglarından':'')+(r.nt!=1&&g.dos=='D2'?', nemli toprak çarpanı üretici toprak tablolarına göre güvenli tarafta seçilmiştir':'')+', gerilim düşümü sınırları Elektrik İç Tesisleri Yönetmeliği m.57’den alınmıştır.'+(!r.uc&&(g.dos[0]=='D'||g.dos=='F'||r.t.m=='a')?' Tek fazda güvenli tarafta kalmak için üç faz akım değeri kullanıldı.':'')
   ].filter(Boolean).map(x=>'<p>'+x+'</p>').join('')}
  $('notes').innerHTML=no.map(x=>'<li>'+x+'</li>').join('');sakla()}
 
-const KEY='kablo-v1',ids=['tip','yuk','cosE','uz','dev','dos','sic','ik','ts'],rad=['faz','br','cos','kul','kor','top'];
+const KEY='kablo-v2',ids=['tip','yuk','cosE','uz','dos','sic','ik','ts'],rad=['faz','br','cos','kul','kor','top'];
 const durum=()=>({a:ids.map(i=>$(i).value),r:rad.map(sec)});
 const sakla=()=>{try{localStorage.setItem(KEY,JSON.stringify(durum()))}catch(e){}};
-function yukle(d){if(!d||!d.a||!TIP[d.a[0]])return;$('tip').value=d.a[0];secenek();$('dos').value=d.a[5];if(!$('dos').value)$('dos').selectedIndex=0;secenek();ids.forEach((i,n)=>{if(i!='tip'&&i!='dos'){const e=$(i),o=e.value;e.value=d.a[n];if(e.tagName=='SELECT'&&!e.value)e.value=o}});rad.forEach((n,i)=>d.r[i]&&document.querySelectorAll('input[name='+n+']').forEach(e=>e.checked=e.value==d.r[i]))}
+function yukle(d){if(!d||!d.a||!TIP[d.a[0]])return;$('tip').value=d.a[0];secenek();$('dos').value=d.a[4];if(!$('dos').value)$('dos').selectedIndex=0;secenek();ids.forEach((i,n)=>{if(i!='tip'&&i!='dos'){const e=$(i),o=e.value;e.value=d.a[n];if(e.tagName=='SELECT'&&!e.value)e.value=o}});rad.forEach((n,i)=>d.r[i]&&document.querySelectorAll('input[name='+n+']').forEach(e=>e.checked=e.value==d.r[i]))}
 secenek();try{yukle(JSON.parse(localStorage.getItem(KEY)))}catch(e){}
 $('f').addEventListener('input',yaz);$('f').addEventListener('submit',e=>{e.preventDefault();document.activeElement.blur()});
 yaz();
