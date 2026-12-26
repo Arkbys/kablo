@@ -1,0 +1,3 @@
+derleme 0
+kucuk 0
+test 0
