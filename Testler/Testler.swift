@@ -2,7 +2,7 @@ import XCTest
 
 final class Testler: XCTestCase {
     let app = XCUIApplication()
-    override func setUp() { continueAfterFailure = true; app.launch() }
+    override func setUp() { continueAfterFailure = true; app.launchArguments = ["-AppleLanguages", "(tr)", "-AppleLocale", "tr_TR"]; app.launch() }
     func resim(_ ad: String) {
         let ek = ProcessInfo.processInfo.environment["SIMULATOR_MODEL_IDENTIFIER"] == "iPhone14,6" ? "se-" : ""
         try? FileManager.default.createDirectory(atPath: "/tmp/resim", withIntermediateDirectories: true)
@@ -23,7 +23,9 @@ final class Testler: XCTestCase {
         bas("doseme"); resim("06-doseme"); bas("Tamam")
         bas("koruma"); yaz("kisaDevreAlani", "16"); resim("07-koruma"); bas("Tamam"); gor("Kısa devre 16 kA")
         bas("adimlar"); resim("08-adimlar"); bas("Tamam")
-        bas("Kaydet"); yaz("Proje adı", "Samsun Havalimanı"); yaz("Hat ya da pano adı", "ADP"); app.typeText("\n"); sleep(1); resim("09-kaydet"); secKaydir("kaydetDugmesi")
+        bas("Kaydet"); yaz("Proje adı", "Örnek Sitesi"); yaz("Hat ya da pano adı", "ADP"); app.typeText("\n"); sleep(1); resim("09-kaydet"); secKaydir("kaydetDugmesi")
+
+        bas("yuk"); yaz("yukAlani", "45"); bas("Tamam"); bas("Kaydet"); gor("Hattı kaydet"); yaz("Hat ya da pano adı", "Asansör panosu"); app.typeText("\n"); sleep(1); secKaydir("kaydetDugmesi")
 
         bas("sekme-Kontrol"); gor("Uygun"); resim("10-kontrol-uygun")
         bas("kablo"); app.buttons["6"].firstMatch.tap(); resim("11-kesit-sec"); secKaydir("N2XH"); bas("Tamam")
