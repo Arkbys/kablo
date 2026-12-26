@@ -40,6 +40,6 @@ final class Testler: XCTestCase {
         bas("sekme-Kesit bul"); bas("kablo"); secKaydir("N2XH tek damarlı"); bas("Tamam"); bas("yuk"); yaz("yukAlani", "500"); bas("Tamam"); resim("20-paralel")
         bas("kablo"); secKaydir("N2XSY 33 kV"); bas("Tamam"); bas("yuk"); yaz("yukAlani", "8000"); bas("Tamam"); resim("21-33kv")
         bas("kablo"); secKaydir("NYM"); bas("Tamam"); resim("22-yok")
-        app.terminate(); app.launch(); bas("sekme-Kayıtlar"); bas("Hakkında"); resim("23-hakkinda")
+        app.terminate(); app.launch(); bas("sekme-Kayıtlar"); bas("Hakkında"); gor("Gizlilik politikası"); gor("Destek ve iletişim"); resim("23-hakkinda"); app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", "Gizlilik politikası")).firstMatch.tap(); XCTAssertTrue(XCUIApplication(bundleIdentifier: "com.apple.mobilesafari").wait(for: .runningForeground, timeout: 20), "Safari acilmadi"); sleep(4); resim("24-safari")
     }
 }

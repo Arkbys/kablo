@@ -167,6 +167,10 @@ struct HakkindaPenceresi: View {
                     Spacer()
                     Button { kapat() } label: { Text("Kapat").font(.cizim(21, true)).foregroundStyle(Color.dokun).frame(height: 44) }.buttonStyle(Basilabilir())
                 }
+                VStack(spacing: 2) {
+                    baglanti("Gizlilik politikası", "https://arkbys.github.io/kablo/gizlilik.html")
+                    baglanti("Destek ve iletişim", "https://arkbys.github.io/kablo/destek.html")
+                }
                 ForEach(bolumler, id: \.0) { b in
                     VStack(alignment: .leading, spacing: 4) {
                         Text(b.0).font(.cizim(23, true)).foregroundStyle(.white)
@@ -177,5 +181,19 @@ struct HakkindaPenceresi: View {
             .padding(20).padding(.top, 8)
         }
         .background(Color.koyu).presentationBackground(Color.koyu).presentationDragIndicator(.visible)
+    }
+    /// Sayfa Safari'de açılır, uygulamanın kendisi internete bağlanmaz
+    @ViewBuilder private func baglanti(_ ad: String, _ adres: String) -> some View {
+        if let u = URL(string: adres) {
+            Link(destination: u) {
+                HStack {
+                    Text(ad).font(.cizim(23, true))
+                    Spacer()
+                    Image(systemName: "arrow.up.right").font(.system(size: 17, weight: .medium)).accessibilityHidden(true)
+                }
+                .foregroundStyle(Color.dokun).padding(.horizontal, 14).frame(maxWidth: .infinity, minHeight: 52).background(Color.zemin)
+            }
+            .buttonStyle(Basilabilir())
+        }
     }
 }
